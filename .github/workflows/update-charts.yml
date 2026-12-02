@@ -1,15 +1,11 @@
 name: Update Spotify charts
 
-# Refreshes charts.json once a day. Two data paths, API first:
-#   1. Official Spotify Web API (fetch_charts_api.py) — reads each country's
-#      "Top 50 - {country}" playlist. Needs the repo secrets
-#      SPOTIFY_CLIENT_ID and SPOTIFY_CLIENT_SECRET. Unproven for a new
-#      Spotify app (new apps may get 403/404 on Spotify-owned playlists).
-#   2. kworb.net fallback (fetch_charts.py) — mirror of the Spotify Charts
-#      daily Top 200, no secrets needed. Runs whenever the API step is
-#      skipped (no secrets) or fails for any reason, so the map stays fresh
-#      either way. If the fallback also fails, the job fails and the map
-#      keeps showing the last good charts.json.
+# Refreshes charts.json once a day from kworb.net — a mirror of the
+# Spotify Charts daily Top 200, no secrets needed. The official Spotify
+# API path was removed Dec 1, 2026: proven blocked for a new app (token
+# OK, HTTP 401 on all 71 playlist-items calls), and it couldn't supply
+# stream counts anyway. If this fetch fails, the job fails and the map
+# keeps showing the last good charts.json.
 on:
   schedule:
     # 12:00 UTC daily — after Spotify posts the new daily charts.
@@ -22,24 +18,12 @@ permissions:
 jobs:
   update-charts:
     runs-on: ubuntu-latest
-    env:
-      SPOTIFY_CLIENT_ID: ${{ secrets.SPOTIFY_CLIENT_ID }}
-      SPOTIFY_CLIENT_SECRET: ${{ secrets.SPOTIFY_CLIENT_SECRET }}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: "3.12"
-      - name: Fetch charts via official Spotify API
-        id: api
-        # Only when both secrets exist; continue-on-error so a failed API
-        # attempt falls through to the kworb step instead of failing the job.
-        if: env.SPOTIFY_CLIENT_ID != '' && env.SPOTIFY_CLIENT_SECRET != ''
-        run: python fetch_charts_api.py
-        continue-on-error: true
-      - name: Fetch charts via kworb (fallback)
-        # Runs when the API step was skipped (no secrets) or failed.
-        if: steps.api.outcome != 'success'
+      - name: Fetch charts via kworb
         run: python fetch_charts.py
       - name: Commit charts.json if it changed
         run: |
