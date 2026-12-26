@@ -1,13 +1,13 @@
 {
- "generated": "2026-12-25T18:24:16Z",
- "chart_date": "2026-12-22",
+ "generated": "2026-12-26T17:24:36Z",
+ "chart_date": "2026-12-24",
  "source": "kworb.net Spotify daily charts (mirror of Spotify Charts daily Top 200); album art via Spotify public oEmbed",
  "countries_with_charts": 72,
  "countries": {
   "AE": {
    "name": "United Arab Emirates",
    "iso": "AE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -15,66 +15,66 @@
      "artist": "Wham!",
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "+2",
-     "streams": 10646,
-     "streams_change": 1126
+     "movement": "=",
+     "streams": 32876,
+     "streams_change": 19324
     },
     {
      "rank": 2,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "+2",
-     "streams": 9773,
-     "streams_change": 920
+     "movement": "+1",
+     "streams": 28444,
+     "streams_change": 16583
     },
     {
      "rank": 3,
-     "title": "The End Of The World",
-     "artist": "SIENNA SPIRO",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
-     "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-     "movement": "-1",
-     "streams": 9453,
-     "streams_change": -92
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+2",
+     "streams": 23228,
+     "streams_change": 14135
     },
     {
      "rank": 4,
      "title": "Snowman",
      "artist": "Sia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
      "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "+1",
-     "streams": 8783,
-     "streams_change": 577
+     "movement": "=",
+     "streams": 21092,
+     "streams_change": 10846
     },
     {
      "rank": 5,
-     "title": "Veezha Veera (From \"O.M: Operation Mole\")",
-     "artist": "Sai Abhyankkar",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0245fb81a71a4d14daf94751d4",
-     "spotify_url": "https://open.spotify.com/track/0cTtcAijZMezfKNEAM2Wr6",
-     "movement": "+1",
-     "streams": 8093,
-     "streams_change": 29
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+4",
+     "streams": 20491,
+     "streams_change": 12003
     }
    ]
   },
   "AR": {
    "name": "Argentina",
    "iso": "AR",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "Vuelve",
      "artist": "Anuel AA",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 336865,
-     "streams_change": 6484
+     "streams": 400619,
+     "streams_change": 42288
     },
     {
      "rank": 2,
@@ -83,55 +83,55 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
      "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
      "movement": "=",
-     "streams": 213933,
-     "streams_change": 3340
+     "streams": 244495,
+     "streams_change": 16195
     },
     {
      "rank": 3,
-     "title": "Sexo Nama",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-     "movement": "=",
-     "streams": 197041,
-     "streams_change": 4672
+     "title": "La Carretera / Quien Dice (En Vivo)",
+     "artist": "DesaKTa2",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027f46374e6a9157df25621d81",
+     "spotify_url": "https://open.spotify.com/track/611F7m2QgOwkhBUzCehv0N",
+     "movement": "+3",
+     "streams": 237499,
+     "streams_change": 66026
     },
     {
      "rank": 4,
+     "title": "Sexo Nama",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
+     "movement": "-1",
+     "streams": 236563,
+     "streams_change": 17089
+    },
+    {
+     "rank": 5,
      "title": "Las mas bonitas son p#tas",
      "artist": "Anuel AA",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2c4ebb82fba77deba3d6f02",
      "spotify_url": "https://open.spotify.com/track/4vJaNTSA8fYLLLSauHmkLe",
-     "movement": "=",
-     "streams": 189104,
-     "streams_change": 3697
-    },
-    {
-     "rank": 5,
-     "title": "BbY WOW",
-     "artist": "KAROL G",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-     "movement": "=",
-     "streams": 171227,
-     "streams_change": 3743
+     "movement": "-1",
+     "streams": 231956,
+     "streams_change": 31000
     }
    ]
   },
   "AT": {
    "name": "Austria",
    "iso": "AT",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "Last Christmas",
      "artist": "Wham!",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 106311,
-     "streams_change": 19013
+     "streams": 406006,
+     "streams_change": 218360
     },
     {
      "rank": 2,
@@ -140,75 +140,75 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 76582,
-     "streams_change": 12729
+     "streams": 285886,
+     "streams_change": 152749
     },
     {
      "rank": 3,
-     "title": "Merry Christmas Everyone",
-     "artist": "Shakin' Stevens",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
-     "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
-     "movement": "=",
-     "streams": 73172,
-     "streams_change": 12143
-    },
-    {
-     "rank": 4,
      "title": "Feliz Navidad",
      "artist": "José Feliciano",
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0257db4e3ca6a227ed612ad0b8",
      "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
-     "movement": "=",
-     "streams": 67882,
-     "streams_change": 12579
+     "movement": "+2",
+     "streams": 283218,
+     "streams_change": 161506
     },
     {
-     "rank": 5,
+     "rank": 4,
      "title": "Rockin' Around The Christmas Tree",
      "artist": "Brenda Lee",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "=",
-     "streams": 65553,
-     "streams_change": 12583
+     "streams": 280449,
+     "streams_change": 156979
+    },
+    {
+     "rank": 5,
+     "title": "Merry Christmas Everyone",
+     "artist": "Shakin' Stevens",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
+     "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+     "movement": "-2",
+     "streams": 280164,
+     "streams_change": 154731
     }
    ]
   },
   "AU": {
    "name": "Australia",
    "iso": "AU",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 287997,
-     "streams_change": 36747
+     "streams": 1122850,
+     "streams_change": 682037
     },
     {
      "rank": 2,
      "title": "Last Christmas",
      "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 279289,
-     "streams_change": 41289
+     "streams": 1193059,
+     "streams_change": 753880
     },
     {
      "rank": 3,
-     "title": "Santa Tell Me",
-     "artist": "Ariana Grande",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
-     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "=",
-     "streams": 214187,
-     "streams_change": 29974
+     "streams": 966947,
+     "streams_change": 614664
     },
     {
      "rank": 4,
@@ -217,139 +217,139 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
      "movement": "=",
-     "streams": 211301,
-     "streams_change": 30058
+     "streams": 966558,
+     "streams_change": 618488
     },
     {
      "rank": 5,
-     "title": "Rockin' Around The Christmas Tree",
-     "artist": "Brenda Lee",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "+1",
-     "streams": 210023,
-     "streams_change": 32493
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "movement": "=",
+     "streams": 821314,
+     "streams_change": 490733
     }
    ]
   },
   "BE": {
    "name": "Belgium",
    "iso": "BE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 356633,
+     "streams_change": 255909
+    },
+    {
+     "rank": 2,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 77018,
-     "streams_change": 4037
-    },
-    {
-     "rank": 2,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 76392,
-     "streams_change": 5161
+     "streams": 325070,
+     "streams_change": 225949
     },
     {
      "rank": 3,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "+1",
-     "streams": 54136,
-     "streams_change": 3060
+     "streams": 237751,
+     "streams_change": 170691
     },
     {
      "rank": 4,
-     "title": "Babydoll",
-     "artist": "Jamie Miller",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02762978a11f6ddee8c55781e7",
-     "spotify_url": "https://open.spotify.com/track/1o9mAOmNm3wT2NdyGV1Ard",
-     "movement": "-1",
-     "streams": 50809,
-     "streams_change": -644
+     "title": "It's the Most Wonderful Time of the Year",
+     "artist": "Andy Williams",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02585897779cf3591ba0f07650",
+     "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+     "movement": "+1",
+     "streams": 236666,
+     "streams_change": 172080
     },
     {
      "rank": 5,
-     "title": "Stop The Wedding!",
-     "artist": "Ashe",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02efe09b635b15763133198101",
-     "spotify_url": "https://open.spotify.com/track/7MOO89Qv9AV7VZkt5mcqA8",
-     "movement": "=",
-     "streams": 50399,
-     "streams_change": 329
+     "title": "Underneath the Tree",
+     "artist": "Kelly Clarkson",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905",
+     "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+     "movement": "+1",
+     "streams": 210734,
+     "streams_change": 149026
     }
    ]
   },
   "BG": {
    "name": "Bulgaria",
    "iso": "BG",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Bonbonche",
-     "artist": "Ayshenur",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ff0b6fe3fb25733b06c2e4b4",
-     "spotify_url": "https://open.spotify.com/track/1lhHWyCA45QNJO7HznfppW",
-     "movement": "=",
-     "streams": 18229,
-     "streams_change": -198
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+13",
+     "streams": 18648,
+     "streams_change": 9579
     },
     {
      "rank": 2,
-     "title": "Резил",
-     "artist": "Selina",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0238fc68e23311c1e94312588a",
-     "spotify_url": "https://open.spotify.com/track/6EJKQu2Ipzv018MlHR3foG",
-     "movement": "=",
-     "streams": 15585,
-     "streams_change": -1248
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+18",
+     "streams": 17427,
+     "streams_change": 9210
     },
     {
      "rank": 3,
-     "title": "Лакома",
-     "artist": "Mirela",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02dd89a94078ea3cafbe1cbbfa",
-     "spotify_url": "https://open.spotify.com/track/2eHH3TkwWDGVGjuYfj2dLV",
-     "movement": "=",
-     "streams": 14740,
-     "streams_change": -82
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+24",
+     "streams": 15916,
+     "streams_change": 8936
     },
     {
      "rank": 4,
-     "title": "Voayor",
-     "artist": "Diona",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e727c8025ee6a6f479c2db0e",
-     "spotify_url": "https://open.spotify.com/track/3CMOPMTEuS7BKEPewguB5b",
-     "movement": "=",
-     "streams": 14511,
-     "streams_change": 461
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+27",
+     "streams": 14231,
+     "streams_change": 7727
     },
     {
      "rank": 5,
-     "title": "ЗВЪНЯ",
-     "artist": "KSIOR",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022bacaaf20c31a22f2cc1b77f",
-     "spotify_url": "https://open.spotify.com/track/4dJ5DLJpct9VstxqVAkLcE",
-     "movement": "=",
-     "streams": 12916,
-     "streams_change": -527
+     "title": "Bonbonche",
+     "artist": "Ayshenur",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ff0b6fe3fb25733b06c2e4b4",
+     "spotify_url": "https://open.spotify.com/track/1lhHWyCA45QNJO7HznfppW",
+     "movement": "-4",
+     "streams": 13959,
+     "streams_change": -4529
     }
    ]
   },
   "BO": {
    "name": "Bolivia",
    "iso": "BO",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -358,8 +358,8 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
      "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
      "movement": "=",
-     "streams": 22539,
-     "streams_change": 768
+     "streams": 23552,
+     "streams_change": 523
     },
     {
      "rank": 2,
@@ -368,102 +368,102 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0204874856f3c501181d060128",
      "spotify_url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV",
      "movement": "=",
-     "streams": 20906,
-     "streams_change": 1557
+     "streams": 23184,
+     "streams_change": 1044
     },
     {
      "rank": 3,
-     "title": "BbY WOW",
-     "artist": "KAROL G",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-     "movement": "=",
-     "streams": 18186,
-     "streams_change": 462
-    },
-    {
-     "rank": 4,
      "title": "Cuando No Era Cantante RMX - Remix",
      "artist": "El Bogueto",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
      "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
-     "movement": "+2",
-     "streams": 17445,
-     "streams_change": 1162
+     "movement": "=",
+     "streams": 20676,
+     "streams_change": 44
     },
     {
-     "rank": 5,
+     "rank": 4,
      "title": "Tu Boda",
      "artist": "Oscar Maydon",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021841b15585341c98f761d252",
      "spotify_url": "https://open.spotify.com/track/1cOboCuWYI2osTOfolMRS6",
      "movement": "=",
-     "streams": 17277,
-     "streams_change": 809
+     "streams": 19721,
+     "streams_change": 411
+    },
+    {
+     "rank": 5,
+     "title": "BbY WOW",
+     "artist": "KAROL G",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
+     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+     "movement": "=",
+     "streams": 19143,
+     "streams_change": 513
     }
    ]
   },
   "BR": {
    "name": "Brazil",
    "iso": "BR",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "Resenha 011",
      "artist": "DG e Batidão Stronda",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c92c4e9886cd10bc559149e9",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c92c4e9886cd10bc559149e9",
      "spotify_url": "https://open.spotify.com/track/5pgi3SjJBTZWKBZ7wj0ZCc",
      "movement": "=",
-     "streams": 2431883,
-     "streams_change": 88421
+     "streams": 3470713,
+     "streams_change": 778392
     },
     {
      "rank": 2,
-     "title": "Resenha 062",
-     "artist": "DG e Batidão Stronda",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ea73282ed71a49ef734091e5",
-     "spotify_url": "https://open.spotify.com/track/1D3LCb0GE9wFLBLm0jVrTV",
-     "movement": "=",
-     "streams": 1615528,
-     "streams_change": 54589
-    },
-    {
-     "rank": 3,
      "title": "Pós - Ao Vivo",
      "artist": "Felipe e Rodrigo",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a59608eb6c89f0f618b4e128",
      "spotify_url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7",
-     "movement": "=",
-     "streams": 1534561,
-     "streams_change": 67261
+     "movement": "+1",
+     "streams": 2285744,
+     "streams_change": 547241
+    },
+    {
+     "rank": 3,
+     "title": "Resenha 062",
+     "artist": "DG e Batidão Stronda",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ea73282ed71a49ef734091e5",
+     "spotify_url": "https://open.spotify.com/track/1D3LCb0GE9wFLBLm0jVrTV",
+     "movement": "-1",
+     "streams": 2255606,
+     "streams_change": 498036
     },
     {
      "rank": 4,
-     "title": "Resenha dos Amigos 4.0",
-     "artist": "DG e Batidão Stronda",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c81abd77b77bb5e9cc2ed17f",
-     "spotify_url": "https://open.spotify.com/track/7xLy44zC4Ox0nCn4Orlwgu",
-     "movement": "=",
-     "streams": 1230961,
-     "streams_change": 521
-    },
-    {
-     "rank": 5,
      "title": "Postinho de Gasolina",
      "artist": "João Gustavo e Murilo",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021752731e20851c0dc53c2b27",
      "spotify_url": "https://open.spotify.com/track/4RuRAwMmuBxw4QsKeFVhxh",
      "movement": "=",
-     "streams": 1184681,
-     "streams_change": 34963
+     "streams": 1999027,
+     "streams_change": 475935
+    },
+    {
+     "rank": 5,
+     "title": "Resenha dos Amigos 4.0",
+     "artist": "DG e Batidão Stronda",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c81abd77b77bb5e9cc2ed17f",
+     "spotify_url": "https://open.spotify.com/track/7xLy44zC4Ox0nCn4Orlwgu",
+     "movement": "+2",
+     "streams": 1541236,
+     "streams_change": 308580
     }
    ]
   },
   "BY": {
    "name": "Belarus",
    "iso": "BY",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -472,55 +472,55 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0216ba2a3622bd0d0d985e3234",
      "spotify_url": "https://open.spotify.com/track/7G7mSV4BebkoHWwKTDvXu9",
      "movement": "=",
-     "streams": 16058,
-     "streams_change": 1665
+     "streams": 13455,
+     "streams_change": -3557
     },
     {
      "rank": 2,
      "title": "ДИНАСТИЯ",
      "artist": "VILLIAN",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f49aca7a14ea9f19f664a7ca",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f49aca7a14ea9f19f664a7ca",
      "spotify_url": "https://open.spotify.com/track/6MtUSSf9h4s2lKkkkXdu5J",
      "movement": "=",
-     "streams": 9922,
-     "streams_change": 312
+     "streams": 11973,
+     "streams_change": 1741
     },
     {
      "rank": 3,
+     "title": "так похуй",
+     "artist": "madk1d",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0241f2347d065be0487b9f5c96",
+     "spotify_url": "https://open.spotify.com/track/1dpHnn6eh4Pz55UproSdJv",
+     "movement": "=",
+     "streams": 5816,
+     "streams_change": 507
+    },
+    {
+     "rank": 4,
      "title": "8 миля",
      "artist": "madk1d",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026c37e2df7d6a120e0b4dcc69",
      "spotify_url": "https://open.spotify.com/track/67llqAFIyR6d6JMjDImDyU",
-     "movement": "+2",
-     "streams": 5103,
-     "streams_change": 404
-    },
-    {
-     "rank": 4,
-     "title": "так похуй",
-     "artist": "madk1d",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0241f2347d065be0487b9f5c96",
-     "spotify_url": "https://open.spotify.com/track/1dpHnn6eh4Pz55UproSdJv",
-     "movement": "=",
-     "streams": 5068,
-     "streams_change": -194
+     "movement": "+1",
+     "streams": 5605,
+     "streams_change": 721
     },
     {
      "rank": 5,
-     "title": "распять",
-     "artist": "greyrock",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02466edeaee926ccc2a2df49d6",
-     "spotify_url": "https://open.spotify.com/track/3pUbDaO5cBfRCZHxSCVMh8",
-     "movement": "+1",
-     "streams": 3868,
-     "streams_change": -271
+     "title": "Who",
+     "artist": "Jimin",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f02c451189a709b9a952aaec",
+     "spotify_url": "https://open.spotify.com/track/7tI8dRuH2Yc6RuoTjxo4dU",
+     "movement": "-1",
+     "streams": 5226,
+     "streams_change": 295
     }
    ]
   },
   "CA": {
    "name": "Canada",
    "iso": "CA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -528,39 +528,39 @@
      "artist": "Wham!",
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "+1",
-     "streams": 389825,
-     "streams_change": 11914
+     "movement": "=",
+     "streams": 853423,
+     "streams_change": 356485
     },
     {
      "rank": 2,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+1",
+     "streams": 824397,
+     "streams_change": 355887
+    },
+    {
+     "rank": 3,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "-1",
-     "streams": 389330,
-     "streams_change": 8359
-    },
-    {
-     "rank": 3,
-     "title": "Rockin' Around The Christmas Tree",
-     "artist": "Brenda Lee",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "=",
-     "streams": 362050,
-     "streams_change": 19122
+     "streams": 820510,
+     "streams_change": 344380
     },
     {
      "rank": 4,
      "title": "Jingle Bell Rock",
      "artist": "Bobby Helms",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
      "movement": "=",
-     "streams": 331602,
-     "streams_change": 11769
+     "streams": 747038,
+     "streams_change": 320966
     },
     {
      "rank": 5,
@@ -569,15 +569,15 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02585897779cf3591ba0f07650",
      "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
      "movement": "=",
-     "streams": 308889,
-     "streams_change": 14660
+     "streams": 672869,
+     "streams_change": 290249
     }
    ]
   },
   "CH": {
    "name": "Switzerland",
    "iso": "CH",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -586,28 +586,28 @@
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 83260,
-     "streams_change": 6378
+     "streams": 345198,
+     "streams_change": 220175
     },
     {
      "rank": 2,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 68347,
-     "streams_change": 4753
+     "streams": 278999,
+     "streams_change": 177873
     },
     {
      "rank": 3,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "=",
-     "streams": 56064,
-     "streams_change": 3405
+     "streams": 237957,
+     "streams_change": 156628
     },
     {
      "rank": 4,
@@ -615,9 +615,9 @@
      "artist": "Bobby Helms",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 51123,
-     "streams_change": 3339
+     "movement": "+1",
+     "streams": 231445,
+     "streams_change": 153070
     },
     {
      "rank": 5,
@@ -626,35 +626,35 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257db4e3ca6a227ed612ad0b8",
      "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
      "movement": "+1",
-     "streams": 50305,
-     "streams_change": 4197
+     "streams": 226282,
+     "streams_change": 150929
     }
    ]
   },
   "CL": {
    "name": "Chile",
    "iso": "CL",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Neblina",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-     "movement": "+1",
-     "streams": 260533,
-     "streams_change": 3894
-    },
-    {
-     "rank": 2,
      "title": "Sexo Nama",
      "artist": "Anuel AA",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
      "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-     "movement": "-1",
-     "streams": 259745,
-     "streams_change": 2219
+     "movement": "=",
+     "streams": 283493,
+     "streams_change": 15613
+    },
+    {
+     "rank": 2,
+     "title": "Neblina",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
+     "movement": "=",
+     "streams": 282566,
+     "streams_change": 17451
     },
     {
      "rank": 3,
@@ -663,102 +663,102 @@
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 240743,
-     "streams_change": 5910
+     "streams": 268543,
+     "streams_change": 20950
     },
     {
      "rank": 4,
-     "title": "Suzuki (from GTAVI: The Album)",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
-     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
-     "movement": "=",
-     "streams": 152558,
-     "streams_change": 1948
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+25",
+     "streams": 263325,
+     "streams_change": 190046
     },
     {
      "rank": 5,
-     "title": "Te Imagino",
-     "artist": "Myke Towers",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
-     "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
-     "movement": "=",
-     "streams": 147121,
-     "streams_change": 1399
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+28",
+     "streams": 245695,
+     "streams_change": 175338
     }
    ]
   },
   "CO": {
    "name": "Colombia",
    "iso": "CO",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Vuelve",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-     "movement": "+1",
-     "streams": 205694,
-     "streams_change": 12416
-    },
-    {
-     "rank": 2,
-     "title": "PARADIXE",
-     "artist": "Feid",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0255ab7b349735d19c43d7aea0",
-     "spotify_url": "https://open.spotify.com/track/1SibbsD9N244CWhIL9FzjN",
-     "movement": "-1",
-     "streams": 203398,
-     "streams_change": 5917
-    },
-    {
-     "rank": 3,
-     "title": "Peli De Terror",
-     "artist": "Køddy G",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0269486e4f8b0192aadba8c847",
-     "spotify_url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf",
-     "movement": "=",
-     "streams": 202994,
-     "streams_change": 11245
-    },
-    {
-     "rank": 4,
      "title": "Tormentos",
      "artist": "Rodolfo Aicardi",
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e6cefead095d22bf7d0d7b60",
      "spotify_url": "https://open.spotify.com/track/5eo0PWDVYIo83HHTLWy5Ub",
-     "movement": "=",
-     "streams": 191819,
-     "streams_change": 4333
+     "movement": "+2",
+     "streams": 379780,
+     "streams_change": 176425
+    },
+    {
+     "rank": 2,
+     "title": "Cariñito",
+     "artist": "Rodolfo Aicardi",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e025a6fe8e9d3257776ddf6a77d",
+     "spotify_url": "https://open.spotify.com/track/3S6RJCUm6TJCGyFnOopr4l",
+     "movement": "+6",
+     "streams": 340395,
+     "streams_change": 182855
+    },
+    {
+     "rank": 3,
+     "title": "Modita Antigua",
+     "artist": "Ryan Castro",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0259f556da1c2ae973ab9511dd",
+     "spotify_url": "https://open.spotify.com/track/1eyNaXZnDLAahd3HdR0XgP",
+     "movement": "+2",
+     "streams": 298888,
+     "streams_change": 118567
+    },
+    {
+     "rank": 4,
+     "title": "El Hijo Ausente",
+     "artist": "Pastor Lopez",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029560a253b6be4f23e247df45",
+     "spotify_url": "https://open.spotify.com/track/3TqgsPZFuI33G3939uyQ1v",
+     "movement": "+9",
+     "streams": 295121,
+     "streams_change": 172268
     },
     {
      "rank": 5,
-     "title": "LNMLDM",
-     "artist": "Hades66",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0230c6441076b24df8cbb57445",
-     "spotify_url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
-     "movement": "+1",
-     "streams": 168650,
-     "streams_change": 9829
+     "title": "Vuelve",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+     "movement": "-4",
+     "streams": 245125,
+     "streams_change": 10689
     }
    ]
   },
   "CR": {
    "name": "Costa Rica",
    "iso": "CR",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "Vuelve",
      "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 39852,
-     "streams_change": 1459
+     "streams": 46822,
+     "streams_change": 3040
     },
     {
      "rank": 2,
@@ -767,75 +767,75 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
      "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
      "movement": "=",
-     "streams": 31033,
-     "streams_change": 99
+     "streams": 36427,
+     "streams_change": 3739
     },
     {
      "rank": 3,
-     "title": "Maleantes",
-     "artist": "Yung Doggo",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021a45c6917895832c5626a649",
-     "spotify_url": "https://open.spotify.com/track/3neXVD417nB5tcmxvbTHVs",
-     "movement": "=",
-     "streams": 25970,
-     "streams_change": 1831
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+28",
+     "streams": 36337,
+     "streams_change": 21542
     },
     {
      "rank": 4,
-     "title": "LNMLDM",
-     "artist": "Hades66",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230c6441076b24df8cbb57445",
-     "spotify_url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
-     "movement": "=",
-     "streams": 24863,
-     "streams_change": 1246
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+35",
+     "streams": 34134,
+     "streams_change": 20529
     },
     {
      "rank": 5,
-     "title": "Las mas bonitas son p#tas",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c2c4ebb82fba77deba3d6f02",
-     "spotify_url": "https://open.spotify.com/track/4vJaNTSA8fYLLLSauHmkLe",
-     "movement": "+1",
-     "streams": 21276,
-     "streams_change": 1684
+     "title": "Feliz Navidad",
+     "artist": "José Feliciano",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257db4e3ca6a227ed612ad0b8",
+     "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+     "movement": "+41",
+     "streams": 33322,
+     "streams_change": 20567
     }
    ]
   },
   "CZ": {
    "name": "Czech Republic",
    "iso": "CZ",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "SuperStar",
-     "artist": "Calin",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257c283d6ab94a1f048b0fff4",
-     "spotify_url": "https://open.spotify.com/track/2R0pXrhBigrg6ZNb3Bv4MH",
-     "movement": "=",
-     "streams": 100186,
-     "streams_change": 2427
+     "title": "Půjdem spolu do Betléma",
+     "artist": "Dětský sbor",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b9b99e966d0a15e0ba019584",
+     "spotify_url": "https://open.spotify.com/track/5AlBWmYSNQsldOfRoF2wK3",
+     "movement": "+22",
+     "streams": 244465,
+     "streams_change": 194899
     },
     {
      "rank": 2,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 87159,
-     "streams_change": 14040
+     "title": "Nesem vám noviny",
+     "artist": "Dětský sbor",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b9b99e966d0a15e0ba019584",
+     "spotify_url": "https://open.spotify.com/track/7uc4ayOEoN4fxputnmjJej",
+     "movement": "+39",
+     "streams": 225792,
+     "streams_change": 192172
     },
     {
      "rank": 3,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 80446,
-     "streams_change": 12666
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "-2",
+     "streams": 207537,
+     "streams_change": 80943
     },
     {
      "rank": 4,
@@ -843,26 +843,26 @@
      "artist": "Ewa Farna",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028cadad95ca693aca18e0be1f",
      "spotify_url": "https://open.spotify.com/track/3j30Y6jVypcZxFiWATyZ4Y",
-     "movement": "+2",
-     "streams": 72479,
-     "streams_change": 11145
+     "movement": "-1",
+     "streams": 203216,
+     "streams_change": 94886
     },
     {
      "rank": 5,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "+2",
-     "streams": 67351,
-     "streams_change": 8815
+     "title": "Aj dnes v Betlémě",
+     "artist": "Dětský sbor",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b9b99e966d0a15e0ba019584",
+     "spotify_url": "https://open.spotify.com/track/3Y11gPU9jy6tYX9P172QxN",
+     "movement": "+61",
+     "streams": 201561,
+     "streams_change": 176028
     }
    ]
   },
   "DE": {
    "name": "Germany",
    "iso": "DE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -871,55 +871,55 @@
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 963646,
-     "streams_change": 172126
+     "streams": 3975140,
+     "streams_change": 2482830
     },
     {
      "rank": 2,
+     "title": "Merry Christmas Everyone",
+     "artist": "Shakin' Stevens",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
+     "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+     "movement": "+1",
+     "streams": 2974312,
+     "streams_change": 1920218
+    },
+    {
+     "rank": 3,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 723439,
-     "streams_change": 128729
-    },
-    {
-     "rank": 3,
-     "title": "Merry Christmas Everyone",
-     "artist": "Shakin' Stevens",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
-     "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
-     "movement": "=",
-     "streams": 681073,
-     "streams_change": 107050
+     "movement": "-1",
+     "streams": 2961001,
+     "streams_change": 1848593
     },
     {
      "rank": 4,
      "title": "Rockin' Around The Christmas Tree",
      "artist": "Brenda Lee",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "=",
-     "streams": 600028,
-     "streams_change": 105805
+     "streams": 2874204,
+     "streams_change": 1867384
     },
     {
      "rank": 5,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 591835,
-     "streams_change": 105910
+     "title": "Feliz Navidad",
+     "artist": "José Feliciano",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0257db4e3ca6a227ed612ad0b8",
+     "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
+     "movement": "+1",
+     "streams": 2514936,
+     "streams_change": 1665027
     }
    ]
   },
   "DK": {
    "name": "Denmark",
    "iso": "DK",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -928,863 +928,8 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 134370,
-     "streams_change": 20226
-    },
-    {
-     "rank": 2,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 108910,
-     "streams_change": 15768
-    },
-    {
-     "rank": 3,
-     "title": "En Af Dig (I Nissernes Tjeneste)",
-     "artist": "Pil",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0290547aec9337d87d1ef5a3ce",
-     "spotify_url": "https://open.spotify.com/track/4A91leIP6nTrW6lymWjQIv",
-     "movement": "=",
-     "streams": 103655,
-     "streams_change": 12069
-    },
-    {
-     "rank": 4,
-     "title": "Tinka",
-     "artist": "Burhan G",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e024fbbdab902a7dfcc3080df8c",
-     "spotify_url": "https://open.spotify.com/track/2f82yXiMKGkX2CtbkhgtvT",
-     "movement": "=",
-     "streams": 103015,
-     "streams_change": 12935
-    },
-    {
-     "rank": 5,
-     "title": "I En Stjerneregn Af Sne",
-     "artist": "Mads Langer",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028c0ccc711faf331a2989edb0",
-     "spotify_url": "https://open.spotify.com/track/2MHiE76HdeJznaQtrLwBug",
-     "movement": "+1",
-     "streams": 94831,
-     "streams_change": 13918
-    }
-   ]
-  },
-  "DO": {
-   "name": "Dominican Republic",
-   "iso": "DO",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Te Imagino",
-     "artist": "Myke Towers",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
-     "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
-     "movement": "=",
-     "streams": 28150,
-     "streams_change": 885
-    },
-    {
-     "rank": 2,
-     "title": "Vuelve",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-     "movement": "=",
-     "streams": 25309,
-     "streams_change": 1573
-    },
-    {
-     "rank": 3,
-     "title": "Ay Mami",
-     "artist": "Jey One",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d172a68583ddc7d6ad7907c",
-     "spotify_url": "https://open.spotify.com/track/0dTEqnyUMdExMdbVP4LpaP",
-     "movement": "=",
-     "streams": 22700,
-     "streams_change": 48
-    },
-    {
-     "rank": 4,
-     "title": "Party En Mi Casa",
-     "artist": "Kreizy k",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9371cb109e290f2b152ed7d",
-     "spotify_url": "https://open.spotify.com/track/1QaXUbtSo9mpfP1Vm1HPlC",
-     "movement": "+1",
-     "streams": 20798,
-     "streams_change": 1331
-    },
-    {
-     "rank": 5,
-     "title": "De Amanecía",
-     "artist": "Yoan Retro",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028656ae13b4b76a52a1422e0b",
-     "spotify_url": "https://open.spotify.com/track/0PIeGpoUBNNZ2zpH8i8ocb",
-     "movement": "-1",
-     "streams": 20485,
-     "streams_change": -826
-    }
-   ]
-  },
-  "EC": {
-   "name": "Ecuador",
-   "iso": "EC",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Vuelve",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-     "movement": "=",
-     "streams": 56244,
-     "streams_change": 3303
-    },
-    {
-     "rank": 2,
-     "title": "Suzuki (from GTAVI: The Album)",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
-     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
-     "movement": "=",
-     "streams": 51910,
-     "streams_change": 1517
-    },
-    {
-     "rank": 3,
-     "title": "BbY WOW",
-     "artist": "KAROL G",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
-     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-     "movement": "=",
-     "streams": 46340,
-     "streams_change": 402
-    },
-    {
-     "rank": 4,
-     "title": "COQUETA",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0204874856f3c501181d060128",
-     "spotify_url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV",
-     "movement": "=",
-     "streams": 44947,
-     "streams_change": 3482
-    },
-    {
-     "rank": 5,
-     "title": "Peli De Terror",
-     "artist": "Køddy G",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0269486e4f8b0192aadba8c847",
-     "spotify_url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf",
-     "movement": "+1",
-     "streams": 39427,
-     "streams_change": 1829
-    }
-   ]
-  },
-  "EE": {
-   "name": "Estonia",
-   "iso": "EE",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 6045,
-     "streams_change": 485
-    },
-    {
-     "rank": 2,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 5113,
-     "streams_change": 136
-    },
-    {
-     "rank": 3,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 5080,
-     "streams_change": 280
-    },
-    {
-     "rank": 4,
-     "title": "Jingle Bell Rock",
-     "artist": "Bobby Helms",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
-     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 4411,
-     "streams_change": 249
-    },
-    {
-     "rank": 5,
-     "title": "Rockin' Around The Christmas Tree",
-     "artist": "Brenda Lee",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "=",
-     "streams": 4245,
-     "streams_change": 293
-    }
-   ]
-  },
-  "EG": {
-   "name": "Egypt",
-   "iso": "EG",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "عشان بحبك",
-     "artist": "Amr Mostafa",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a7cd6948144601a6283be7e7",
-     "spotify_url": "https://open.spotify.com/track/50Rb6alaDZvC0ZTm3CfVXo",
-     "movement": "=",
-     "streams": 96019,
-     "streams_change": -2290
-    },
-    {
-     "rank": 2,
-     "title": "Wlad ElHalal",
-     "artist": "Tamer Ashour",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf9166fd17d82c90b780632a",
-     "spotify_url": "https://open.spotify.com/track/6du4t0ZuW4Jt4MIAITABWC",
-     "movement": "+2",
-     "streams": 92928,
-     "streams_change": 2730
-    },
-    {
-     "rank": 3,
-     "title": "EL BADLA WEL FOSTAN",
-     "artist": "abulhawa",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0255c86923f007352fe1b3931e",
-     "spotify_url": "https://open.spotify.com/track/2xYITR2JakEl8VxnQQ0Th8",
-     "movement": "=",
-     "streams": 91330,
-     "streams_change": 637
-    },
-    {
-     "rank": 4,
-     "title": "بتأفلم وتحور",
-     "artist": "حمو المرشدي",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02be69b97d49c7da0884ecd4d0",
-     "spotify_url": "https://open.spotify.com/track/0VUbQwTUNShOmpcidJclhq",
-     "movement": "-2",
-     "streams": 90834,
-     "streams_change": -6872
-    },
-    {
-     "rank": 5,
-     "title": "El Hazz",
-     "artist": "Wegz",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0265e03dc7ef0962888178ddc6",
-     "spotify_url": "https://open.spotify.com/track/2rc9bqGbOob4s0wcPUWK6b",
-     "movement": "+2",
-     "streams": 85794,
-     "streams_change": 1377
-    }
-   ]
-  },
-  "ES": {
-   "name": "Spain",
-   "iso": "ES",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Megan Foxxx",
-     "artist": "Cyril Kamer",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e1c0e3d8bd96626956d00cb7",
-     "spotify_url": "https://open.spotify.com/track/3TJxVOXtwo3OGOvDKgWNie",
-     "movement": "+1",
-     "streams": 373345,
-     "streams_change": 52555
-    },
-    {
-     "rank": 2,
-     "title": "Te Imagino",
-     "artist": "Myke Towers",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
-     "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
-     "movement": "-1",
-     "streams": 332738,
-     "streams_change": 4097
-    },
-    {
-     "rank": 3,
-     "title": "RETRICA",
-     "artist": "Lucho RK",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a544af82b6e7bbbf9aff62eb",
-     "spotify_url": "https://open.spotify.com/track/7AZ2LheRr13nDXyVrXKKMQ",
-     "movement": "=",
-     "streams": 321877,
-     "streams_change": 10339
-    },
-    {
-     "rank": 4,
-     "title": "YES",
-     "artist": "mvrk",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e022aaeffde8b15d45f700e9aa1",
-     "spotify_url": "https://open.spotify.com/track/1W64BKmImb9ANaVl10mhcD",
-     "movement": "=",
-     "streams": 278885,
-     "streams_change": 5836
-    },
-    {
-     "rank": 5,
-     "title": "LA GRACIOSA",
-     "artist": "Quevedo",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b84b5d956376cb8e55425f5",
-     "spotify_url": "https://open.spotify.com/track/0TJYJrUDKQ1btt4g0Xwklw",
-     "movement": "=",
-     "streams": 276974,
-     "streams_change": 13182
-    }
-   ]
-  },
-  "FI": {
-   "name": "Finland",
-   "iso": "FI",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 75067,
-     "streams_change": 15135
-    },
-    {
-     "rank": 2,
-     "title": "Joulun kanssas jaan",
-     "artist": "Haloo Helsinki!",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020c91366a61819ab13dfbd37b",
-     "spotify_url": "https://open.spotify.com/track/3RCxl6HWK4ADOzMbY8FZCw",
-     "movement": "+3",
-     "streams": 67013,
-     "streams_change": 14498
-    },
-    {
-     "rank": 3,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "+1",
-     "streams": 65374,
-     "streams_change": 12632
-    },
-    {
-     "rank": 4,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "+2",
-     "streams": 59852,
-     "streams_change": 12099
-    },
-    {
-     "rank": 5,
-     "title": "Lucky Me",
-     "artist": "Isac Elliot",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02db33148ce7e4a2591f1cee92",
-     "spotify_url": "https://open.spotify.com/track/08vkNt7YE2roKvCANAUqXO",
-     "movement": "-2",
-     "streams": 58910,
-     "streams_change": 1883
-    }
-   ]
-  },
-  "FR": {
-   "name": "France",
-   "iso": "FR",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Dedans",
-     "artist": "L2B",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0297c0edcaf6d3feabe7ffe69f",
-     "spotify_url": "https://open.spotify.com/track/76afFB8dlUYFhW1INRfi01",
-     "movement": "=",
-     "streams": 384260,
-     "streams_change": 9539
-    },
-    {
-     "rank": 2,
-     "title": "Jet Lag",
-     "artist": "Tiakola",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02df0dc3baa35a92fc787e6e33",
-     "spotify_url": "https://open.spotify.com/track/5CYfZNnRoSRzMwaLyl4ey1",
-     "movement": "=",
-     "streams": 341535,
-     "streams_change": 388
-    },
-    {
-     "rank": 3,
-     "title": "Bodycount",
-     "artist": "Le Crime",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024aaef5426cdc44542d1c8a69",
-     "spotify_url": "https://open.spotify.com/track/4tJWZr9CkDDbiUPOShhvZY",
-     "movement": "+1",
-     "streams": 291629,
-     "streams_change": -4468
-    },
-    {
-     "rank": 4,
-     "title": "Tchiki",
-     "artist": "Aya Nakamura",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022f694bf86d4a7975d6c2bdc4",
-     "spotify_url": "https://open.spotify.com/track/4aWNY7a5Zi25pZ18Nm1R30",
-     "movement": "-1",
-     "streams": 290415,
-     "streams_change": -5897
-    },
-    {
-     "rank": 5,
-     "title": "Fille à Papa",
-     "artist": "Vacra",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02aba4577db2879cde6f4c70ba",
-     "spotify_url": "https://open.spotify.com/track/2x7ItKbPQXhqXad1SwVnwS",
-     "movement": "=",
-     "streams": 273053,
-     "streams_change": -9233
-    }
-   ]
-  },
-  "GB": {
-   "name": "United Kingdom",
-   "iso": "GB",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 1047031,
-     "streams_change": 85316
-    },
-    {
-     "rank": 2,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 877444,
-     "streams_change": 53416
-    },
-    {
-     "rank": 3,
-     "title": "Fairytale of New York",
-     "artist": "The Pogues",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
-     "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
-     "movement": "=",
-     "streams": 694030,
-     "streams_change": 61111
-    },
-    {
-     "rank": 4,
-     "title": "Rockin' Around The Christmas Tree",
-     "artist": "Brenda Lee",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
-     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "=",
-     "streams": 680175,
-     "streams_change": 53142
-    },
-    {
-     "rank": 5,
-     "title": "Jingle Bell Rock",
-     "artist": "Bobby Helms",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
-     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 649817,
-     "streams_change": 41491
-    }
-   ]
-  },
-  "GR": {
-   "name": "Greece",
-   "iso": "GR",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "MASSARI",
-     "artist": "TOQUEL",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
-     "spotify_url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8",
-     "movement": "=",
-     "streams": 154347,
-     "streams_change": 11986
-    },
-    {
-     "rank": 2,
-     "title": "AI",
-     "artist": "TOQUEL",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
-     "spotify_url": "https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz",
-     "movement": "=",
-     "streams": 112296,
-     "streams_change": 3303
-    },
-    {
-     "rank": 3,
-     "title": "MASHALLAH",
-     "artist": "TOQUEL",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
-     "spotify_url": "https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO",
-     "movement": "=",
-     "streams": 105601,
-     "streams_change": 649
-    },
-    {
-     "rank": 4,
-     "title": "ROULETA",
-     "artist": "Trannos",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4b0613bfb70078ad07ae2ba",
-     "spotify_url": "https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf",
-     "movement": "+3",
-     "streams": 75989,
-     "streams_change": 5793
-    },
-    {
-     "rank": 5,
-     "title": "FORTUNA",
-     "artist": "RACK",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027f3ddc8962f984f1e8276f03",
-     "spotify_url": "https://open.spotify.com/track/4peOZFAZWUqPYngUA3rk4S",
-     "movement": "-1",
-     "streams": 74674,
-     "streams_change": -6071
-    }
-   ]
-  },
-  "GT": {
-   "name": "Guatemala",
-   "iso": "GT",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Olimpo",
-     "artist": "Neton Vega",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e1ad864f2e476cdd9ebc42b",
-     "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-     "movement": "=",
-     "streams": 97208,
-     "streams_change": 1368
-    },
-    {
-     "rank": 2,
-     "title": "Suzuki (from GTAVI: The Album)",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
-     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
-     "movement": "=",
-     "streams": 81641,
-     "streams_change": 3960
-    },
-    {
-     "rank": 3,
-     "title": "Es de Tejas",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e026ef317a3c4a1a60220a42e64",
-     "spotify_url": "https://open.spotify.com/track/0jPa3Wk3aChakJSsAJtq8n",
-     "movement": "+1",
-     "streams": 61644,
-     "streams_change": 2277
-    },
-    {
-     "rank": 4,
-     "title": "ATRAVESAO",
-     "artist": "Rey Quinto",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020b70237f762198c2ae219fa9",
-     "spotify_url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
-     "movement": "-1",
-     "streams": 61283,
-     "streams_change": 795
-    },
-    {
-     "rank": 5,
-     "title": "Cuando No Era Cantante RMX - Remix",
-     "artist": "El Bogueto",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
-     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
-     "movement": "+4",
-     "streams": 53109,
-     "streams_change": 4751
-    }
-   ]
-  },
-  "HK": {
-   "name": "Hong Kong",
-   "iso": "HK",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "無人駕駛 (5:55pm on the bus) - Live",
-     "artist": "Kiri T",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208f6e751954477f859ac7f98",
-     "spotify_url": "https://open.spotify.com/track/1f0vdxCtyYGFTo7iIMJu2t",
-     "movement": "=",
-     "streams": 23970,
-     "streams_change": 110
-    },
-    {
-     "rank": 2,
-     "title": "goofy",
-     "artist": "Anson Lo 盧瀚霆",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ee64bcf96ae8084800e45978",
-     "spotify_url": "https://open.spotify.com/track/1vKAiIADzfg8yTnZIV4wlV",
-     "movement": "=",
-     "streams": 23672,
-     "streams_change": 1883
-    },
-    {
-     "rank": 3,
-     "title": "午夜場",
-     "artist": "Anson Lo 盧瀚霆",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ec7bda3ca12e42e45619289c",
-     "spotify_url": "https://open.spotify.com/track/0bvvsZ5pb87hXyZ7hQq11U",
-     "movement": "+1",
-     "streams": 22202,
-     "streams_change": 1924
-    },
-    {
-     "rank": 4,
-     "title": "寂寞圓舞",
-     "artist": "Keung To",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f377730d2a9c2e432139ac79",
-     "spotify_url": "https://open.spotify.com/track/7yi7r8GxBX82iwVet5VBG5",
-     "movement": "-1",
-     "streams": 20917,
-     "streams_change": 382
-    },
-    {
-     "rank": 5,
-     "title": "The End Of The World",
-     "artist": "SIENNA SPIRO",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0230f4e9f1df826d5d2da6af34",
-     "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-     "movement": "+1",
-     "streams": 20154,
-     "streams_change": 1231
-    }
-   ]
-  },
-  "HN": {
-   "name": "Honduras",
-   "iso": "HN",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Vuelve",
-     "artist": "Anuel AA",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
-     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-     "movement": "=",
-     "streams": 32386,
-     "streams_change": 2256
-    },
-    {
-     "rank": 2,
-     "title": "Olimpo",
-     "artist": "Neton Vega",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e1ad864f2e476cdd9ebc42b",
-     "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-     "movement": "=",
-     "streams": 26260,
-     "streams_change": 418
-    },
-    {
-     "rank": 3,
-     "title": "Suzuki (from GTAVI: The Album)",
-     "artist": "Fuerza Regida",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
-     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
-     "movement": "=",
-     "streams": 24843,
-     "streams_change": 556
-    },
-    {
-     "rank": 4,
-     "title": "Cuando No Era Cantante RMX - Remix",
-     "artist": "El Bogueto",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
-     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
-     "movement": "+1",
-     "streams": 19911,
-     "streams_change": 1868
-    },
-    {
-     "rank": 5,
-     "title": "Alma Rota",
-     "artist": "Dalvin La Melodia",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b766cac233616d27c690d0c",
-     "spotify_url": "https://open.spotify.com/track/1PcFWaVib2MUwJRTFByJeT",
-     "movement": "-1",
-     "streams": 19558,
-     "streams_change": 527
-    }
-   ]
-  },
-  "HU": {
-   "name": "Hungary",
-   "iso": "HU",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Celica",
-     "artist": "Manuel",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b2c25a3e9e0adfb06593fdb",
-     "spotify_url": "https://open.spotify.com/track/41QGkp0Rk4OcAC7TMkCc2d",
-     "movement": "=",
-     "streams": 76329,
-     "streams_change": -3240
-    },
-    {
-     "rank": 2,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "+1",
-     "streams": 66339,
-     "streams_change": 10833
-    },
-    {
-     "rank": 3,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "+1",
-     "streams": 62455,
-     "streams_change": 9520
-    },
-    {
-     "rank": 4,
-     "title": "Hot TopiCC",
-     "artist": "KKevin",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e023ec677d48eeccf29dfe7342d",
-     "spotify_url": "https://open.spotify.com/track/2LA1yTfQ7uINr0H6NlLj21",
-     "movement": "-2",
-     "streams": 59924,
-     "streams_change": -257
-    },
-    {
-     "rank": 5,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 58052,
-     "streams_change": 9382
-    }
-   ]
-  },
-  "ID": {
-   "name": "Indonesia",
-   "iso": "ID",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Dunia Yang Nanti",
-     "artist": "Raim Laode",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8fa9e6e50618c340dc283ff",
-     "spotify_url": "https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT",
-     "movement": "+1",
-     "streams": 982851,
-     "streams_change": 6387
-    },
-    {
-     "rank": 2,
-     "title": "Iqro'",
-     "artist": "Raim Laode",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8fa9e6e50618c340dc283ff",
-     "spotify_url": "https://open.spotify.com/track/2ImWVGyYTRMi64861WCCcq",
-     "movement": "-1",
-     "streams": 981018,
-     "streams_change": -23604
-    },
-    {
-     "rank": 3,
-     "title": "Sesi Potret",
-     "artist": "eńau",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02172768978c7f929803ad7e8b",
-     "spotify_url": "https://open.spotify.com/track/4xoY4lZNoTjEuHsSmhgF1G",
-     "movement": "=",
-     "streams": 938736,
-     "streams_change": 16322
-    },
-    {
-     "rank": 4,
-     "title": "Amnesia",
-     "artist": "Al-Ghazali",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b0e2b5e8f68a2dc600c12478",
-     "spotify_url": "https://open.spotify.com/track/5yUjO084QWrMxM4EqpgWFr",
-     "movement": "=",
-     "streams": 882094,
-     "streams_change": -27174
-    },
-    {
-     "rank": 5,
-     "title": "Separuh Aku",
-     "artist": "Noah",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ef9c61634ef59e7ee439dacc",
-     "spotify_url": "https://open.spotify.com/track/4sJmv194lQKWjytpaxH1Vj",
-     "movement": "+2",
-     "streams": 790916,
-     "streams_change": 108854
-    }
-   ]
-  },
-  "IE": {
-   "name": "Ireland",
-   "iso": "IE",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 133093,
-     "streams_change": 25720
+     "streams": 370666,
+     "streams_change": 176188
     },
     {
      "rank": 2,
@@ -1793,18 +938,189 @@
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 112505,
-     "streams_change": 20061
+     "streams": 283071,
+     "streams_change": 125830
     },
     {
      "rank": 3,
-     "title": "Fairytale of New York",
-     "artist": "The Pogues",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
-     "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+     "title": "Merry Christmas Everyone",
+     "artist": "Shakin' Stevens",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d962f3b4235f8c6429a829fb",
+     "spotify_url": "https://open.spotify.com/track/2TE4xW3ImvpltVU0cPcKUn",
+     "movement": "+5",
+     "streams": 227564,
+     "streams_change": 102596
+    },
+    {
+     "rank": 4,
+     "title": "Driving Home for Christmas - 2019 Remaster",
+     "artist": "Chris Rea",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02952d1b269c3e6db7bf69974b",
+     "spotify_url": "https://open.spotify.com/track/27qAMKrDdKEs8HDXcvR24R",
+     "movement": "+2",
+     "streams": 227327,
+     "streams_change": 98180
+    },
+    {
+     "rank": 5,
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
      "movement": "=",
-     "streams": 99207,
-     "streams_change": 19743
+     "streams": 227303,
+     "streams_change": 97299
+    }
+   ]
+  },
+  "DO": {
+   "name": "Dominican Republic",
+   "iso": "DO",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Te Imagino",
+     "artist": "Myke Towers",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
+     "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
+     "movement": "=",
+     "streams": 34484,
+     "streams_change": 2613
+    },
+    {
+     "rank": 2,
+     "title": "Ay Mami",
+     "artist": "Jey One",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020d172a68583ddc7d6ad7907c",
+     "spotify_url": "https://open.spotify.com/track/0dTEqnyUMdExMdbVP4LpaP",
+     "movement": "+1",
+     "streams": 32282,
+     "streams_change": 8674
+    },
+    {
+     "rank": 3,
+     "title": "Vuelve",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+     "movement": "-1",
+     "streams": 28759,
+     "streams_change": 326
+    },
+    {
+     "rank": 4,
+     "title": "Party En Mi Casa",
+     "artist": "Kreizy k",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d9371cb109e290f2b152ed7d",
+     "spotify_url": "https://open.spotify.com/track/1QaXUbtSo9mpfP1Vm1HPlC",
+     "movement": "=",
+     "streams": 27467,
+     "streams_change": 4182
+    },
+    {
+     "rank": 5,
+     "title": "Alma Rota",
+     "artist": "Dalvin La Melodia",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b766cac233616d27c690d0c",
+     "spotify_url": "https://open.spotify.com/track/1PcFWaVib2MUwJRTFByJeT",
+     "movement": "+5",
+     "streams": 27422,
+     "streams_change": 9050
+    }
+   ]
+  },
+  "EC": {
+   "name": "Ecuador",
+   "iso": "EC",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Vuelve",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+     "movement": "=",
+     "streams": 63925,
+     "streams_change": 1790
+    },
+    {
+     "rank": 2,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+33",
+     "streams": 58728,
+     "streams_change": 32806
+    },
+    {
+     "rank": 3,
+     "title": "Suzuki (from GTAVI: The Album)",
+     "artist": "Fuerza Regida",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
+     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+     "movement": "-1",
+     "streams": 58719,
+     "streams_change": 3025
+    },
+    {
+     "rank": 4,
+     "title": "BbY WOW",
+     "artist": "KAROL G",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0221deb742375f88edfb2e7368",
+     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
+     "movement": "-1",
+     "streams": 54713,
+     "streams_change": 4132
+    },
+    {
+     "rank": 5,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+41",
+     "streams": 54560,
+     "streams_change": 30505
+    }
+   ]
+  },
+  "EE": {
+   "name": "Estonia",
+   "iso": "EE",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 19211,
+     "streams_change": 9416
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 14908,
+     "streams_change": 6789
+    },
+    {
+     "rank": 3,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+2",
+     "streams": 14364,
+     "streams_change": 6979
     },
     {
      "rank": 4,
@@ -1813,25 +1129,709 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "=",
-     "streams": 91267,
-     "streams_change": 17343
+     "streams": 13852,
+     "streams_change": 6399
     },
     {
      "rank": 5,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "-2",
+     "streams": 13343,
+     "streams_change": 5435
+    }
+   ]
+  },
+  "EG": {
+   "name": "Egypt",
+   "iso": "EG",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "عشان بحبك",
+     "artist": "Amr Mostafa",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a7cd6948144601a6283be7e7",
+     "spotify_url": "https://open.spotify.com/track/50Rb6alaDZvC0ZTm3CfVXo",
+     "movement": "=",
+     "streams": 107394,
+     "streams_change": 8854
+    },
+    {
+     "rank": 2,
+     "title": "El Hazz",
+     "artist": "Wegz",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0265e03dc7ef0962888178ddc6",
+     "spotify_url": "https://open.spotify.com/track/2rc9bqGbOob4s0wcPUWK6b",
+     "movement": "+1",
+     "streams": 105876,
+     "streams_change": 10409
+    },
+    {
+     "rank": 3,
+     "title": "Wlad ElHalal",
+     "artist": "Tamer Ashour",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02cf9166fd17d82c90b780632a",
+     "spotify_url": "https://open.spotify.com/track/6du4t0ZuW4Jt4MIAITABWC",
+     "movement": "-1",
+     "streams": 103641,
+     "streams_change": 8140
+    },
+    {
+     "rank": 4,
+     "title": "EL BADLA WEL FOSTAN",
+     "artist": "abulhawa",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e023964d75646e7d0ddffcf09e0",
+     "spotify_url": "https://open.spotify.com/track/33rX9JMPuR0drLx9LI3gOA",
+     "movement": "=",
+     "streams": 91837,
+     "streams_change": 2203
+    },
+    {
+     "rank": 5,
+     "title": "بتأفلم وتحور",
+     "artist": "حمو المرشدي",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02be69b97d49c7da0884ecd4d0",
+     "spotify_url": "https://open.spotify.com/track/0VUbQwTUNShOmpcidJclhq",
+     "movement": "=",
+     "streams": 90335,
+     "streams_change": 5139
+    }
+   ]
+  },
+  "ES": {
+   "name": "Spain",
+   "iso": "ES",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+20",
+     "streams": 587223,
+     "streams_change": 385200
+    },
+    {
+     "rank": 2,
+     "title": "Palillos y Panderos",
+     "artist": "Niña Pastori",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6031f02e041d30eb690afb0",
+     "spotify_url": "https://open.spotify.com/track/57ND119bD1fI0pkxH8sH05",
+     "movement": "+24",
+     "streams": 567982,
+     "streams_change": 386469
+    },
+    {
+     "rank": 3,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+21",
+     "streams": 535915,
+     "streams_change": 348789
+    },
+    {
+     "rank": 4,
+     "title": "Megan Foxxx",
+     "artist": "Cyril Kamer",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e1c0e3d8bd96626956d00cb7",
+     "spotify_url": "https://open.spotify.com/track/3TJxVOXtwo3OGOvDKgWNie",
+     "movement": "-3",
+     "streams": 421160,
+     "streams_change": -9411
+    },
+    {
+     "rank": 5,
+     "title": "Te Imagino",
+     "artist": "Myke Towers",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e028962a4b9f4e3e1e8ede55d02",
+     "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
+     "movement": "-3",
+     "streams": 365217,
+     "streams_change": -12461
+    }
+   ]
+  },
+  "FI": {
+   "name": "Finland",
+   "iso": "FI",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 172978,
+     "streams_change": 47150
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+1",
+     "streams": 148868,
+     "streams_change": 40632
+    },
+    {
+     "rank": 3,
+     "title": "Joulun kanssas jaan",
+     "artist": "Haloo Helsinki!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e020c91366a61819ab13dfbd37b",
+     "spotify_url": "https://open.spotify.com/track/3RCxl6HWK4ADOzMbY8FZCw",
+     "movement": "-1",
+     "streams": 143100,
+     "streams_change": 34445
+    },
+    {
+     "rank": 4,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "=",
+     "streams": 124373,
+     "streams_change": 29719
+    },
+    {
+     "rank": 5,
+     "title": "Sydämeeni joulun teen",
+     "artist": "Vesa-Matti Loiri",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c2b670d5c7bae3b01baf28b2",
+     "spotify_url": "https://open.spotify.com/track/2Kouu3rnDZ5ZVqWtPEAsGo",
+     "movement": "+1",
+     "streams": 114049,
+     "streams_change": 36185
+    }
+   ]
+  },
+  "FR": {
+   "name": "France",
+   "iso": "FR",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+7",
+     "streams": 1007486,
+     "streams_change": 751208
+    },
+    {
+     "rank": 2,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+7",
+     "streams": 1028685,
+     "streams_change": 790209
+    },
+    {
+     "rank": 3,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+20",
+     "streams": 729848,
+     "streams_change": 566210
+    },
+    {
+     "rank": 4,
+     "title": "It's the Most Wonderful Time of the Year",
+     "artist": "Andy Williams",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02585897779cf3591ba0f07650",
+     "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+     "movement": "+30",
+     "streams": 682081,
+     "streams_change": 533341
+    },
+    {
+     "rank": 5,
+     "title": "Sleigh Ride",
+     "artist": "The Ronettes",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021f0d5a8ff630fd5944c3936d",
+     "spotify_url": "https://open.spotify.com/track/7fUYUcWy853HS8YJn0b3Sr",
+     "movement": "+36",
+     "streams": 637201,
+     "streams_change": 497828
+    }
+   ]
+  },
+  "GB": {
+   "name": "United Kingdom",
+   "iso": "GB",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 2515783,
+     "streams_change": 1135271
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 1874682,
+     "streams_change": 789505
+    },
+    {
+     "rank": 3,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 1646161,
+     "streams_change": 699405
+    },
+    {
+     "rank": 4,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+1",
+     "streams": 1596025,
+     "streams_change": 723244
+    },
+    {
+     "rank": 5,
+     "title": "Fairytale of New York",
+     "artist": "The Pogues",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
+     "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+     "movement": "-1",
+     "streams": 1493333,
+     "streams_change": 611307
+    }
+   ]
+  },
+  "GR": {
+   "name": "Greece",
+   "iso": "GR",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "MASSARI",
+     "artist": "TOQUEL",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
+     "spotify_url": "https://open.spotify.com/track/201UQwOad7OehawHN6wRr8",
+     "movement": "=",
+     "streams": 144297,
+     "streams_change": -9750
+    },
+    {
+     "rank": 2,
+     "title": "AI",
+     "artist": "TOQUEL",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
+     "spotify_url": "https://open.spotify.com/track/4E8v6LbqsNOIZ55KX4elAz",
+     "movement": "=",
+     "streams": 103203,
+     "streams_change": -8655
+    },
+    {
+     "rank": 3,
+     "title": "MASHALLAH",
+     "artist": "TOQUEL",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02e0040b27a39e01db3a0002e3",
+     "spotify_url": "https://open.spotify.com/track/6APmdxSkn82DfxYPVppLNO",
+     "movement": "=",
+     "streams": 102083,
+     "streams_change": -5765
+    },
+    {
+     "rank": 4,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+18",
+     "streams": 67392,
+     "streams_change": 28813
+    },
+    {
+     "rank": 5,
+     "title": "ROULETA",
+     "artist": "Trannos",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a4b0613bfb70078ad07ae2ba",
+     "spotify_url": "https://open.spotify.com/track/5fEY2nFjY7JRAWJaDzAwFf",
+     "movement": "-1",
+     "streams": 66931,
+     "streams_change": -8922
+    }
+   ]
+  },
+  "GT": {
+   "name": "Guatemala",
+   "iso": "GT",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Olimpo",
+     "artist": "Neton Vega",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e1ad864f2e476cdd9ebc42b",
+     "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
+     "movement": "=",
+     "streams": 100601,
+     "streams_change": 2680
+    },
+    {
+     "rank": 2,
+     "title": "Suzuki (from GTAVI: The Album)",
+     "artist": "Fuerza Regida",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
+     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+     "movement": "=",
+     "streams": 86897,
+     "streams_change": 1878
+    },
+    {
+     "rank": 3,
+     "title": "Es de Tejas",
+     "artist": "Fuerza Regida",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026ef317a3c4a1a60220a42e64",
+     "spotify_url": "https://open.spotify.com/track/0jPa3Wk3aChakJSsAJtq8n",
+     "movement": "=",
+     "streams": 69707,
+     "streams_change": 2271
+    },
+    {
+     "rank": 4,
+     "title": "ATRAVESAO",
+     "artist": "Rey Quinto",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e020b70237f762198c2ae219fa9",
+     "spotify_url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
+     "movement": "=",
+     "streams": 69215,
+     "streams_change": 2555
+    },
+    {
+     "rank": 5,
+     "title": "Navidad Sin Ti",
+     "artist": "Los Bukis",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02ef0b7d259a64661c41ba5e36",
+     "spotify_url": "https://open.spotify.com/track/0BgKO3jvcTWhJ8Y8egyAn1",
+     "movement": "+43",
+     "streams": 68348,
+     "streams_change": 36984
+    }
+   ]
+  },
+  "HK": {
+   "name": "Hong Kong",
+   "iso": "HK",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+11",
+     "streams": 28944,
+     "streams_change": 14890
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+17",
+     "streams": 26422,
+     "streams_change": 14437
+    },
+    {
+     "rank": 3,
+     "title": "無人駕駛 (5:55pm on the bus) - Live",
+     "artist": "Kiri T",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208f6e751954477f859ac7f98",
+     "spotify_url": "https://open.spotify.com/track/1f0vdxCtyYGFTo7iIMJu2t",
+     "movement": "-2",
+     "streams": 22179,
+     "streams_change": -1852
+    },
+    {
+     "rank": 4,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "+13",
+     "streams": 21303,
+     "streams_change": 9192
+    },
+    {
+     "rank": 5,
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "movement": "+23",
+     "streams": 20377,
+     "streams_change": 10078
+    }
+   ]
+  },
+  "HN": {
+   "name": "Honduras",
+   "iso": "HN",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Vuelve",
+     "artist": "Anuel AA",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b7a7358892930f2e6f92aca2",
+     "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
+     "movement": "=",
+     "streams": 37124,
+     "streams_change": 2068
+    },
+    {
+     "rank": 2,
+     "title": "Alma Rota",
+     "artist": "Dalvin La Melodia",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027b766cac233616d27c690d0c",
+     "spotify_url": "https://open.spotify.com/track/1PcFWaVib2MUwJRTFByJeT",
+     "movement": "+2",
+     "streams": 29413,
+     "streams_change": 5564
+    },
+    {
+     "rank": 3,
+     "title": "Olimpo",
+     "artist": "Neton Vega",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022e1ad864f2e476cdd9ebc42b",
+     "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
+     "movement": "-1",
+     "streams": 28567,
+     "streams_change": 1722
+    },
+    {
+     "rank": 4,
+     "title": "Suzuki (from GTAVI: The Album)",
+     "artist": "Fuerza Regida",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0280028ec6e7fb8f21fb3ba153",
+     "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
+     "movement": "-1",
+     "streams": 28052,
+     "streams_change": 1524
+    },
+    {
+     "rank": 5,
+     "title": "Cuando No Era Cantante RMX - Remix",
+     "artist": "El Bogueto",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e025572179fd49fb366926d2369",
+     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
+     "movement": "=",
+     "streams": 23958,
+     "streams_change": 1187
+    }
+   ]
+  },
+  "HU": {
+   "name": "Hungary",
+   "iso": "HU",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 207906,
+     "streams_change": 91477
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 174764,
+     "streams_change": 77632
+    },
+    {
+     "rank": 3,
      "title": "Jingle Bell Rock",
      "artist": "Bobby Helms",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
      "movement": "=",
-     "streams": 88172,
-     "streams_change": 15826
+     "streams": 164006,
+     "streams_change": 75185
+    },
+    {
+     "rank": 4,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a75e532b61dac3ddafd022ef",
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "=",
+     "streams": 151009,
+     "streams_change": 63978
+    },
+    {
+     "rank": 5,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 146589,
+     "streams_change": 64976
+    }
+   ]
+  },
+  "ID": {
+   "name": "Indonesia",
+   "iso": "ID",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Dunia Yang Nanti",
+     "artist": "Raim Laode",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a8fa9e6e50618c340dc283ff",
+     "spotify_url": "https://open.spotify.com/track/1sVQuuvFDKu6vklPVeiUXT",
+     "movement": "=",
+     "streams": 963197,
+     "streams_change": -17031
+    },
+    {
+     "rank": 2,
+     "title": "Iqro'",
+     "artist": "Raim Laode",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02a8fa9e6e50618c340dc283ff",
+     "spotify_url": "https://open.spotify.com/track/2ImWVGyYTRMi64861WCCcq",
+     "movement": "=",
+     "streams": 920641,
+     "streams_change": -23062
+    },
+    {
+     "rank": 3,
+     "title": "Sesi Potret",
+     "artist": "eńau",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02172768978c7f929803ad7e8b",
+     "spotify_url": "https://open.spotify.com/track/4xoY4lZNoTjEuHsSmhgF1G",
+     "movement": "=",
+     "streams": 850477,
+     "streams_change": -34858
+    },
+    {
+     "rank": 4,
+     "title": "Amnesia",
+     "artist": "Al-Ghazali",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02b0e2b5e8f68a2dc600c12478",
+     "spotify_url": "https://open.spotify.com/track/5yUjO084QWrMxM4EqpgWFr",
+     "movement": "=",
+     "streams": 729921,
+     "streams_change": -39478
+    },
+    {
+     "rank": 5,
+     "title": "Separuh Aku",
+     "artist": "Noah",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ef9c61634ef59e7ee439dacc",
+     "spotify_url": "https://open.spotify.com/track/4sJmv194lQKWjytpaxH1Vj",
+     "movement": "=",
+     "streams": 725570,
+     "streams_change": -23601
+    }
+   ]
+  },
+  "IE": {
+   "name": "Ireland",
+   "iso": "IE",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 290226,
+     "streams_change": 118155
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 213260,
+     "streams_change": 76959
+    },
+    {
+     "rank": 3,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 200267,
+     "streams_change": 74207
+    },
+    {
+     "rank": 4,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+1",
+     "streams": 195855,
+     "streams_change": 79220
+    },
+    {
+     "rank": 5,
+     "title": "Fairytale of New York",
+     "artist": "The Pogues",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d78a4f4946cd9081bd6b57b5",
+     "spotify_url": "https://open.spotify.com/track/3VTNVsTTu05dmTsVFrmGpK",
+     "movement": "-1",
+     "streams": 189995,
+     "streams_change": 65644
     }
    ]
   },
   "IL": {
    "name": "Israel",
    "iso": "IL",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -1840,55 +1840,55 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0219f178290299d729331bed7b",
      "spotify_url": "https://open.spotify.com/track/5cX6kFahuM5ypMPvcWCg9t",
      "movement": "=",
-     "streams": 78245,
-     "streams_change": 2419
+     "streams": 103500,
+     "streams_change": 11633
     },
     {
      "rank": 2,
+     "title": "לילה לבן",
+     "artist": "נדב חנציס",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6e0db86523de4af4cb7ce49",
+     "spotify_url": "https://open.spotify.com/track/5bLZfKp34HRdDQxOgj4RAb",
+     "movement": "=",
+     "streams": 76828,
+     "streams_change": 10415
+    },
+    {
+     "rank": 3,
      "title": "קאט לדבר הבא",
      "artist": "נדב חנציס",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027c054962bcefa5939f51e368",
      "spotify_url": "https://open.spotify.com/track/4Nx17F3hhny6jw0CMOUQ65",
      "movement": "=",
-     "streams": 57770,
-     "streams_change": 785
-    },
-    {
-     "rank": 3,
-     "title": "גולגול מנקות",
-     "artist": "young buta",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e024c9f9b72eb149c98dba42ebc",
-     "spotify_url": "https://open.spotify.com/track/08TzEYPXq76AsuS0d4wdxv",
-     "movement": "=",
-     "streams": 54944,
-     "streams_change": -293
+     "streams": 62557,
+     "streams_change": 6604
     },
     {
      "rank": 4,
      "title": "מטריקס",
      "artist": "Mor",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bb50041ee67822d3cc895a99",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02bb50041ee67822d3cc895a99",
      "spotify_url": "https://open.spotify.com/track/0e5hr0cMGBhHkWXEoU2I26",
-     "movement": "=",
-     "streams": 54789,
-     "streams_change": 3764
+     "movement": "+1",
+     "streams": 59744,
+     "streams_change": 9083
     },
     {
      "rank": 5,
-     "title": "לילה לבן",
-     "artist": "נדב חנציס",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c6e0db86523de4af4cb7ce49",
-     "spotify_url": "https://open.spotify.com/track/5bLZfKp34HRdDQxOgj4RAb",
-     "movement": "+3",
-     "streams": 50879,
-     "streams_change": 5359
+     "title": "קומראן",
+     "artist": "Ofek Adanek",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c93c712f4ec83dea76fcf0c1",
+     "spotify_url": "https://open.spotify.com/track/3xODXJxwLBfne8LoD4PNtk",
+     "movement": "-1",
+     "streams": 59397,
+     "streams_change": 8175
     }
    ]
   },
   "IN": {
    "name": "India",
    "iso": "IN",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -1904,7 +1904,7 @@
      "rank": 2,
      "title": "Aeroplane",
      "artist": "Paal Dabba",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0208aa982fbce85aa62f0af869",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0208aa982fbce85aa62f0af869",
      "spotify_url": "https://open.spotify.com/track/2iM6Pzrx6xBVZxz14zwXpZ",
      "movement": "=",
      "streams": 0,
@@ -1912,31 +1912,31 @@
     },
     {
      "rank": 3,
-     "title": "Dilruba Dilnasheen",
-     "artist": "Rito Riba",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0285a09efa7b28fd0715932d1d",
-     "spotify_url": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF",
-     "movement": "=",
+     "title": "Veezha Veera (From \"O.M: Operation Mole\")",
+     "artist": "Sai Abhyankkar",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0245fb81a71a4d14daf94751d4",
+     "spotify_url": "https://open.spotify.com/track/0cTtcAijZMezfKNEAM2Wr6",
+     "movement": "+1",
      "streams": 0,
      "streams_change": 0
     },
     {
      "rank": 4,
-     "title": "Veezha Veera (From \"O.M: Operation Mole\")",
+     "title": "FA FA FA (From \"O.M: Operation Mole\")",
      "artist": "Sai Abhyankkar",
      "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e0245fb81a71a4d14daf94751d4",
-     "spotify_url": "https://open.spotify.com/track/0cTtcAijZMezfKNEAM2Wr6",
-     "movement": "=",
+     "spotify_url": "https://open.spotify.com/track/2eYuxYcxVcKcVIJFNfbfgU",
+     "movement": "+2",
      "streams": 0,
      "streams_change": 0
     },
     {
      "rank": 5,
-     "title": "Barsaat",
-     "artist": "Banjaare",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a0b110307ee3dc10a74e3562",
-     "spotify_url": "https://open.spotify.com/track/0DpUQ3mpAGy3bYsEKVy6t5",
-     "movement": "=",
+     "title": "Dilruba Dilnasheen",
+     "artist": "Rito Riba",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0285a09efa7b28fd0715932d1d",
+     "spotify_url": "https://open.spotify.com/track/3ZhV3K4tmdYofyLKPS5KqF",
+     "movement": "-2",
      "streams": 0,
      "streams_change": 0
     }
@@ -1945,7 +1945,7 @@
   "IS": {
    "name": "Iceland",
    "iso": "IS",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -1954,8 +1954,8 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 10391,
-     "streams_change": 1317
+     "streams": 19910,
+     "streams_change": 6153
     },
     {
      "rank": 2,
@@ -1964,8 +1964,8 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02049440587b59697c4082bb24",
      "spotify_url": "https://open.spotify.com/track/5PBsDt2vYSTSjuSnf35qMp",
      "movement": "=",
-     "streams": 9427,
-     "streams_change": 1151
+     "streams": 19005,
+     "streams_change": 7005
     },
     {
      "rank": 3,
@@ -1974,216 +1974,216 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 8770,
-     "streams_change": 1064
+     "streams": 16142,
+     "streams_change": 5024
     },
     {
      "rank": 4,
-     "title": "Öðruvísi jól",
-     "artist": "Króli",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0289e55f6415f620950ef97bd5",
-     "spotify_url": "https://open.spotify.com/track/6hXfLSJ9Zflfw2DMeQRnIE",
-     "movement": "=",
-     "streams": 7973,
-     "streams_change": 1050
+     "title": "Það snjóar",
+     "artist": "Sigurður Guðmundsson",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02fd5bedc51d9214858bfb6556",
+     "spotify_url": "https://open.spotify.com/track/6ysi2LwFuBCgdfQgUDxU63",
+     "movement": "+4",
+     "streams": 15711,
+     "streams_change": 6751
     },
     {
      "rank": 5,
-     "title": "Ég hlakka svo til",
-     "artist": "Svala",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e022a92238c647eab7bc24179b4",
-     "spotify_url": "https://open.spotify.com/track/7tnaA3OaJ3a6UfXkcgpaIe",
-     "movement": "+1",
-     "streams": 7841,
-     "streams_change": 1061
+     "title": "It's Beginning to Look a Lot like Christmas",
+     "artist": "Michael Bublé",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02b601df2f604eabf6f1302337",
+     "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+     "movement": "+6",
+     "streams": 14593,
+     "streams_change": 6135
     }
    ]
   },
   "IT": {
    "name": "Italy",
    "iso": "IT",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Acqua Santa",
-     "artist": "Shiva",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02bf0ba366b35b3a29f74c8c18",
-     "spotify_url": "https://open.spotify.com/track/6HsjIddCDjQHW9GwIFLz22",
-     "movement": "=",
-     "streams": 352331,
-     "streams_change": 14227
-    },
-    {
-     "rank": 2,
-     "title": "Victory Lap",
-     "artist": "Sfera Ebbasta",
-     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02f7f95b53d9ce62ec31a29eec",
-     "spotify_url": "https://open.spotify.com/track/2tmwbR99VkM2oJ2dWZ8Vx4",
-     "movement": "=",
-     "streams": 318001,
-     "streams_change": 16227
-    },
-    {
-     "rank": 3,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "+1",
-     "streams": 220435,
-     "streams_change": 33775
+     "movement": "+2",
+     "streams": 710614,
+     "streams_change": 422208
     },
     {
-     "rank": 4,
+     "rank": 2,
      "title": "Last Christmas",
      "artist": "Wham!",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "+2",
-     "streams": 210719,
-     "streams_change": 33715
+     "streams": 764191,
+     "streams_change": 476321
+    },
+    {
+     "rank": 3,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02fd56f3c7a294f5cfe51c7b17",
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+2",
+     "streams": 550235,
+     "streams_change": 330279
+    },
+    {
+     "rank": 4,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e027845f74d6db14b400fa61cd3",
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+3",
+     "streams": 531414,
+     "streams_change": 315828
     },
     {
      "rank": 5,
-     "title": "800 cv",
-     "artist": "Sfera Ebbasta",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f7f95b53d9ce62ec31a29eec",
-     "spotify_url": "https://open.spotify.com/track/5enru95abMUdvoZGqaWqjL",
-     "movement": "-2",
-     "streams": 202470,
-     "streams_change": 10774
+     "title": "Underneath the Tree",
+     "artist": "Kelly Clarkson",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c87992b7588879f66d192905",
+     "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+     "movement": "+6",
+     "streams": 477802,
+     "streams_change": 280469
     }
    ]
   },
   "JP": {
    "name": "Japan",
    "iso": "JP",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Yes! 東京",
-     "artist": "EBiDAN (恵比寿学園男子部)",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02902e640490a6decd6dcebef8",
-     "spotify_url": "https://open.spotify.com/track/7L1UsUbSqowTKwrgT0v8AS",
-     "movement": "=",
-     "streams": 386730,
-     "streams_change": 24692
-    },
-    {
-     "rank": 2,
      "title": "クリスマスソング",
      "artist": "back number",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0259a14a1d53eb5610f84c8382",
      "spotify_url": "https://open.spotify.com/track/5P8ZvBQoCrujjNcLAxO3Su",
-     "movement": "=",
-     "streams": 329332,
-     "streams_change": 23468
+     "movement": "+1",
+     "streams": 550282,
+     "streams_change": 183414
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+6",
+     "streams": 464432,
+     "streams_change": 222320
     },
     {
      "rank": 3,
-     "title": "結び",
-     "artist": "Ayumu Imazu",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0295133adae7e60650f2b6b4b9",
-     "spotify_url": "https://open.spotify.com/track/2j0mQg77Ivev2aIksyiiqc",
-     "movement": "=",
-     "streams": 306034,
-     "streams_change": 11289
+     "title": "Yes! 東京",
+     "artist": "EBiDAN (恵比寿学園男子部)",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02902e640490a6decd6dcebef8",
+     "spotify_url": "https://open.spotify.com/track/7L1UsUbSqowTKwrgT0v8AS",
+     "movement": "-2",
+     "streams": 382188,
+     "streams_change": -1608
     },
     {
      "rank": 4,
-     "title": "ブルーアンバー",
-     "artist": "back number",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a58f0d10db6a676c3b422fda",
-     "spotify_url": "https://open.spotify.com/track/35MeePbBnryubkVG0v8GbI",
-     "movement": "+1",
-     "streams": 293570,
-     "streams_change": 11842
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "movement": "+13",
+     "streams": 367460,
+     "streams_change": 173133
     },
     {
      "rank": 5,
-     "title": "しわあわせ",
-     "artist": "Vaundy",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02e0c3a68b9981c2e7b25f9737",
-     "spotify_url": "https://open.spotify.com/track/4GvJskA0Jn4NorP2YWxuaf",
-     "movement": "-1",
-     "streams": 288425,
-     "streams_change": -233
+     "title": "ヒロイン",
+     "artist": "back number",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0259a14a1d53eb5610f84c8382",
+     "spotify_url": "https://open.spotify.com/track/3hBAYbAECEix9raaTq8S3H",
+     "movement": "+1",
+     "streams": 328935,
+     "streams_change": 48528
     }
    ]
   },
   "KR": {
    "name": "South Korea",
    "iso": "KR",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02c0862332847213b151ffab31",
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+6",
+     "streams": 103537,
+     "streams_change": 48440
+    },
+    {
+     "rank": 2,
      "title": "Love Options",
      "artist": "BESTie",
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02ffffd73723e720ebc9117046",
      "spotify_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
-     "movement": "=",
-     "streams": 106688,
-     "streams_change": -3112
-    },
-    {
-     "rank": 2,
-     "title": "체포하겠어",
-     "artist": "ILLIT",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e021f58c639b6168c4201474582",
-     "spotify_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
-     "movement": "=",
-     "streams": 85415,
-     "streams_change": 992
+     "movement": "-1",
+     "streams": 101502,
+     "streams_change": -8659
     },
     {
      "rank": 3,
-     "title": "NEON",
-     "artist": "A2O",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e0225b69ed0c9ed813822eb3a3a",
-     "spotify_url": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
-     "movement": "+1",
-     "streams": 76076,
-     "streams_change": 781
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02f2d2adaa21ad616df6241e7d",
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+14",
+     "streams": 84655,
+     "streams_change": 41657
     },
     {
      "rank": 4,
-     "title": "Love is Blind (Feat. Jung Kook of BTS)",
-     "artist": "CODE KUNST",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029a617f4bfa273f14588697d5",
-     "spotify_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
-     "movement": "-1",
-     "streams": 74791,
-     "streams_change": -2212
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
+     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a1db745e63940bc06985dea5",
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "movement": "+8",
+     "streams": 83778,
+     "streams_change": 36879
     },
     {
      "rank": 5,
-     "title": "The Adult I Dreamed Of",
-     "artist": "머무르",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02a82b27081867e9380d6b02e4",
-     "spotify_url": "https://open.spotify.com/track/67bXdWqZFre6lPaBIaZHlO",
-     "movement": "=",
-     "streams": 72831,
-     "streams_change": 286
+     "title": "체포하겠어",
+     "artist": "ILLIT",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e021f58c639b6168c4201474582",
+     "spotify_url": "https://open.spotify.com/track/30T1Q5lsYzCEKzifUWwFWM",
+     "movement": "-3",
+     "streams": 82177,
+     "streams_change": -3285
     }
    ]
   },
   "KZ": {
    "name": "Kazakhstan",
    "iso": "KZ",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
      "title": "Қайта орал",
      "artist": "Omir",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02287714d2dbb393e07870099c",
+     "art": "https://image-cdn-ak.spotifycdn.com/image/ab67616d00001e02287714d2dbb393e07870099c",
      "spotify_url": "https://open.spotify.com/track/32a0NGmkk1Y8VpRlyLVkyC",
      "movement": "=",
-     "streams": 29155,
-     "streams_change": 2073
+     "streams": 30906,
+     "streams_change": 1102
     },
     {
      "rank": 2,
@@ -2192,28 +2192,28 @@
      "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e02d6303e26cfc999e10ebafed4",
      "spotify_url": "https://open.spotify.com/track/6H0Cwn6q63629PQ64tbWPP",
      "movement": "=",
-     "streams": 22876,
-     "streams_change": 525
+     "streams": 24018,
+     "streams_change": 729
     },
     {
      "rank": 3,
-     "title": "Reflections",
-     "artist": "The Neighbourhood",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e029b6ac98a52f62d5cb473da40",
-     "spotify_url": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV",
-     "movement": "=",
-     "streams": 16157,
-     "streams_change": -731
+     "title": "Sagynysh",
+     "artist": "Sadraddin",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6dtj59wR2KAl2RUXS9R4Sa",
+     "movement": "+1",
+     "streams": 15462,
+     "streams_change": 197
     },
     {
      "rank": 4,
-     "title": "Кездесіп қалайық",
-     "artist": "Abzal Uteshov",
-     "art": "https://image-cdn-fa.spotifycdn.com/image/ab67616d00001e026b8608f69dae3d36f6264dcc",
-     "spotify_url": "https://open.spotify.com/track/2Hel8B5KRCCL3HE2y8MzJz",
-     "movement": "+2",
-     "streams": 15075,
-     "streams_change": 1278
+     "title": "Reflections",
+     "artist": "The Neighbourhood",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2xql0pid3EUwW38AsywxhV",
+     "movement": "-1",
+     "streams": 14752,
+     "streams_change": -701
     },
     {
      "rank": 5,
@@ -2221,16 +2221,16 @@
      "artist": "VILLIAN",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6MtUSSf9h4s2lKkkkXdu5J",
-     "movement": "-1",
-     "streams": 14423,
-     "streams_change": 70
+     "movement": "=",
+     "streams": 14687,
+     "streams_change": -39
     }
    ]
   },
   "LT": {
    "name": "Lithuania",
    "iso": "LT",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2239,122 +2239,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 12856,
-     "streams_change": 1230
-    },
-    {
-     "rank": 2,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "+1",
-     "streams": 10565,
-     "streams_change": 820
-    },
-    {
-     "rank": 3,
-     "title": "Sakartvelas - Special Version",
-     "artist": "Different Dimension",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/4Z8TQKcc37pwMYFVxldDv0",
-     "movement": "-1",
-     "streams": 9926,
-     "streams_change": -439
-    },
-    {
-     "rank": 4,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "+3",
-     "streams": 9892,
-     "streams_change": 1114
-    },
-    {
-     "rank": 5,
-     "title": "Kas Kaltas",
-     "artist": "Jessica Shy",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/5yQkJakm60muq0pyAvwQ4J",
-     "movement": "+3",
-     "streams": 9131,
-     "streams_change": 698
-    }
-   ]
-  },
-  "LU": {
-   "name": "Luxembourg",
-   "iso": "LU",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Seven",
-     "artist": "Jung Kook",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
-     "movement": "=",
-     "streams": 28043,
-     "streams_change": 11929
-    },
-    {
-     "rank": 2,
-     "title": "3D",
-     "artist": "Jung Kook",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/01qFKNWq73UfEslI0GvumE",
-     "movement": "+3",
-     "streams": 5948,
-     "streams_change": 2230
-    },
-    {
-     "rank": 3,
-     "title": "Standing Next to You",
-     "artist": "Jung Kook",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2KslE17cAJNHTsI2MI0jb2",
-     "movement": "+6",
-     "streams": 5589,
-     "streams_change": 2522
-    },
-    {
-     "rank": 4,
-     "title": "Love is Blind (Feat. Jung Kook of BTS)",
-     "artist": "CODE KUNST",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
-     "movement": "=",
-     "streams": 5174,
-     "streams_change": 1332
-    },
-    {
-     "rank": 5,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "-3",
-     "streams": 4618,
-     "streams_change": 377
-    }
-   ]
-  },
-  "LV": {
-   "name": "Latvia",
-   "iso": "LV",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 8831,
-     "streams_change": 700
+     "streams": 37284,
+     "streams_change": 18137
     },
     {
      "rank": 2,
@@ -2363,8 +2249,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 7600,
-     "streams_change": 449
+     "streams": 27591,
+     "streams_change": 12505
     },
     {
      "rank": 3,
@@ -2373,18 +2259,75 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
      "movement": "=",
-     "streams": 6855,
-     "streams_change": 296
+     "streams": 26397,
+     "streams_change": 12870
     },
     {
      "rank": 4,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 25479,
+     "streams_change": 11965
+    },
+    {
+     "rank": 5,
      "title": "Snowman",
      "artist": "Sia",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
      "movement": "=",
-     "streams": 6804,
-     "streams_change": 322
+     "streams": 23137,
+     "streams_change": 9730
+    }
+   ]
+  },
+  "LU": {
+   "name": "Luxembourg",
+   "iso": "LU",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Seven",
+     "artist": "Jung Kook",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
+     "movement": "=",
+     "streams": 24200,
+     "streams_change": -9006
+    },
+    {
+     "rank": 2,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+2",
+     "streams": 20757,
+     "streams_change": 14767
+    },
+    {
+     "rank": 3,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+3",
+     "streams": 16834,
+     "streams_change": 11324
+    },
+    {
+     "rank": 4,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+4",
+     "streams": 15040,
+     "streams_change": 10528
     },
     {
      "rank": 5,
@@ -2392,16 +2335,73 @@
      "artist": "Brenda Lee",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+2",
+     "streams": 14977,
+     "streams_change": 10323
+    }
+   ]
+  },
+  "LV": {
+   "name": "Latvia",
+   "iso": "LV",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 31679,
+     "streams_change": 17988
+    },
+    {
+     "rank": 2,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
      "movement": "+1",
-     "streams": 6739,
-     "streams_change": 705
+     "streams": 25080,
+     "streams_change": 14235
+    },
+    {
+     "rank": 3,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "-1",
+     "streams": 24944,
+     "streams_change": 13268
+    },
+    {
+     "rank": 4,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 24141,
+     "streams_change": 13482
+    },
+    {
+     "rank": 5,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "=",
+     "streams": 20598,
+     "streams_change": 10480
     }
    ]
   },
   "MA": {
    "name": "Morocco",
    "iso": "MA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2410,8 +2410,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5Xy0qqP85xyAD7epPutFDo",
      "movement": "=",
-     "streams": 59949,
-     "streams_change": -1428
+     "streams": 57562,
+     "streams_change": -3155
     },
     {
      "rank": 2,
@@ -2419,46 +2419,46 @@
      "artist": "Shaw",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6oAXsyL0b1vm5G43jcfNa6",
-     "movement": "+1",
-     "streams": 43653,
-     "streams_change": 1489
+     "movement": "=",
+     "streams": 43915,
+     "streams_change": -3594
     },
     {
      "rank": 3,
-     "title": "BENT SULTAN",
-     "artist": "Bayadis",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/700STiYvbIYg5WGc3c0aNL",
-     "movement": "-1",
-     "streams": 41323,
-     "streams_change": -1424
-    },
-    {
-     "rank": 4,
      "title": "KILOWAT",
      "artist": "Stormy",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5m5HDOt6RIKVsBGAm2uyN0",
-     "movement": "=",
-     "streams": 39307,
-     "streams_change": -1312
+     "movement": "+1",
+     "streams": 38835,
+     "streams_change": -2827
+    },
+    {
+     "rank": 4,
+     "title": "GHALAT",
+     "artist": "Najm",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7JKvIKNiyaBlG1pLTuVZPd",
+     "movement": "-1",
+     "streams": 38288,
+     "streams_change": -3942
     },
     {
      "rank": 5,
-     "title": "BALBOA",
-     "artist": "Ramoon",
+     "title": "BENT SULTAN",
+     "artist": "Bayadis",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/6g2jU67glYfRMmuaXafiPI",
-     "movement": "+1",
-     "streams": 38113,
-     "streams_change": 277
+     "spotify_url": "https://open.spotify.com/track/700STiYvbIYg5WGc3c0aNL",
+     "movement": "=",
+     "streams": 38120,
+     "streams_change": 101
     }
    ]
   },
   "MX": {
    "name": "Mexico",
    "iso": "MX",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2467,8 +2467,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
      "movement": "=",
-     "streams": 1679755,
-     "streams_change": 19388
+     "streams": 1715678,
+     "streams_change": 44155
     },
     {
      "rank": 2,
@@ -2477,28 +2477,28 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6U7pLc5fR5ksO2Ljl7Bgjo",
      "movement": "=",
-     "streams": 1419132,
-     "streams_change": 19489
+     "streams": 1534877,
+     "streams_change": 66950
     },
     {
      "rank": 3,
+     "title": "DMX - Olivia La Flaka 2",
+     "artist": "Natanael Cano",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT",
+     "movement": "=",
+     "streams": 1337093,
+     "streams_change": 25395
+    },
+    {
+     "rank": 4,
      "title": "Suzuki (from GTAVI: The Album)",
      "artist": "Fuerza Regida",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
      "movement": "=",
-     "streams": 1236255,
-     "streams_change": 24193
-    },
-    {
-     "rank": 4,
-     "title": "DMX - Olivia La Flaka 2",
-     "artist": "Natanael Cano",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/5c33mICcgyyVw6XlSYrmTT",
-     "movement": "+1",
-     "streams": 1207702,
-     "streams_change": 210779
+     "streams": 1303352,
+     "streams_change": 44570
     },
     {
      "rank": 5,
@@ -2506,16 +2506,16 @@
      "artist": "Fuerza Regida",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0jPa3Wk3aChakJSsAJtq8n",
-     "movement": "-1",
-     "streams": 1078290,
-     "streams_change": 25563
+     "movement": "=",
+     "streams": 1233076,
+     "streams_change": 76635
     }
    ]
   },
   "MY": {
    "name": "Malaysia",
    "iso": "MY",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2524,8 +2524,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
      "movement": "=",
-     "streams": 111170,
-     "streams_change": 939
+     "streams": 112927,
+     "streams_change": 561
     },
     {
      "rank": 2,
@@ -2534,8 +2534,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0w2kjlWmp8JUMtylt0kNMh",
      "movement": "=",
-     "streams": 99162,
-     "streams_change": 2211
+     "streams": 105194,
+     "streams_change": 2791
     },
     {
      "rank": 3,
@@ -2544,35 +2544,35 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7ujApz6iFP3PmKIDGcaGbe",
      "movement": "=",
-     "streams": 90784,
-     "streams_change": -355
+     "streams": 88205,
+     "streams_change": 9
     },
     {
      "rank": 4,
-     "title": "Amnesia",
-     "artist": "Al-Ghazali",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/5yUjO084QWrMxM4EqpgWFr",
-     "movement": "=",
-     "streams": 76874,
-     "streams_change": -1848
-    },
-    {
-     "rank": 5,
      "title": "UNETHICAL",
      "artist": "Faouzia",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7G8EmDx7L5zRHb6rBJDqEG",
-     "movement": "+3",
-     "streams": 76866,
-     "streams_change": 2952
+     "movement": "=",
+     "streams": 79856,
+     "streams_change": 1570
+    },
+    {
+     "rank": 5,
+     "title": "The One That Got Away",
+     "artist": "Katy Perry",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2009X8GyWTqyxIdzAEYW6N",
+     "movement": "+1",
+     "streams": 75858,
+     "streams_change": 1824
     }
    ]
   },
   "NG": {
    "name": "Nigeria",
    "iso": "NG",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2581,8 +2581,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/11FIkIgmpU9IViyh7li1gZ",
      "movement": "=",
-     "streams": 499568,
-     "streams_change": -15672
+     "streams": 552641,
+     "streams_change": 39947
     },
     {
      "rank": 2,
@@ -2591,8 +2591,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3DeUqiIXw3wKmSdBnkHcBT",
      "movement": "=",
-     "streams": 457211,
-     "streams_change": -32342
+     "streams": 407109,
+     "streams_change": -26428
     },
     {
      "rank": 3,
@@ -2601,35 +2601,35 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6d4YQtaZ7M4WwoYiTC2U06",
      "movement": "=",
-     "streams": 307209,
-     "streams_change": 10835
+     "streams": 326810,
+     "streams_change": 15382
     },
     {
      "rank": 4,
-     "title": "BACK 2 U",
-     "artist": "Seyi Vibez",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/29lRRXMfpgZCVKib8gFLEU",
-     "movement": "=",
-     "streams": 223136,
-     "streams_change": -11456
-    },
-    {
-     "rank": 5,
      "title": "INFERNO",
      "artist": "Peruzzi",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3FCIOA44iYIDsjDNeXthc1",
-     "movement": "+3",
-     "streams": 218429,
-     "streams_change": 9401
+     "movement": "+1",
+     "streams": 277035,
+     "streams_change": 24515
+    },
+    {
+     "rank": 5,
+     "title": "Gratitude",
+     "artist": "Asake",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7hiRlw64LXcHpGAVJ6eUzv",
+     "movement": "-1",
+     "streams": 277004,
+     "streams_change": 16231
     }
    ]
   },
   "NI": {
    "name": "Nicaragua",
    "iso": "NI",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2638,55 +2638,55 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 21226,
-     "streams_change": 1873
+     "streams": 24579,
+     "streams_change": 1831
     },
     {
      "rank": 2,
+     "title": "Navidad Sin Ti",
+     "artist": "Los Bukis",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0BgKO3jvcTWhJ8Y8egyAn1",
+     "movement": "+38",
+     "streams": 20136,
+     "streams_change": 12730
+    },
+    {
+     "rank": 3,
      "title": "Olimpo",
      "artist": "Neton Vega",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-     "movement": "=",
-     "streams": 17855,
-     "streams_change": 639
+     "movement": "-1",
+     "streams": 19160,
+     "streams_change": 1603
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Suzuki (from GTAVI: The Album)",
      "artist": "Fuerza Regida",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
      "movement": "=",
-     "streams": 16563,
-     "streams_change": 587
+     "streams": 18359,
+     "streams_change": 1257
     },
     {
-     "rank": 4,
+     "rank": 5,
      "title": "Peli De Terror",
      "artist": "Køddy G",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/23XDZWXMOiRrm0qoKXCPbf",
      "movement": "=",
-     "streams": 15416,
-     "streams_change": 982
-    },
-    {
-     "rank": 5,
-     "title": "Cuando No Era Cantante RMX - Remix",
-     "artist": "El Bogueto",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
-     "movement": "=",
-     "streams": 14671,
-     "streams_change": 1537
+     "streams": 17916,
+     "streams_change": 1281
     }
    ]
   },
   "NL": {
    "name": "Netherlands",
    "iso": "NL",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2695,8 +2695,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 248574,
-     "streams_change": 8270
+     "streams": 680321,
+     "streams_change": 376291
     },
     {
      "rank": 2,
@@ -2705,142 +2705,28 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 233014,
-     "streams_change": 5961
+     "streams": 625112,
+     "streams_change": 345887
     },
     {
      "rank": 3,
-     "title": "Underneath the Tree",
-     "artist": "Kelly Clarkson",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
-     "movement": "=",
-     "streams": 170734,
-     "streams_change": 2686
-    },
-    {
-     "rank": 4,
-     "title": "Santa Tell Me",
-     "artist": "Ariana Grande",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-     "movement": "=",
-     "streams": 169722,
-     "streams_change": 5980
-    },
-    {
-     "rank": 5,
      "title": "It's the Most Wonderful Time of the Year",
      "artist": "Andy Williams",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
-     "movement": "=",
-     "streams": 166175,
-     "streams_change": 4246
-    }
-   ]
-  },
-  "NO": {
-   "name": "Norway",
-   "iso": "NO",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 150517,
-     "streams_change": 23748
-    },
-    {
-     "rank": 2,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 135946,
-     "streams_change": 20924
-    },
-    {
-     "rank": 3,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 117677,
-     "streams_change": 18327
+     "movement": "+2",
+     "streams": 489140,
+     "streams_change": 284874
     },
     {
      "rank": 4,
-     "title": "It's Beginning to Look a Lot like Christmas",
-     "artist": "Michael Bublé",
+     "title": "Underneath the Tree",
+     "artist": "Kelly Clarkson",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
-     "movement": "+1",
-     "streams": 99182,
-     "streams_change": 16634
-    },
-    {
-     "rank": 5,
-     "title": "Siste Dans - fra Snøsøsteren",
-     "artist": "Delara",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/6YSq1MHTG61D0p489GqcLA",
+     "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
      "movement": "-1",
-     "streams": 97672,
-     "streams_change": 13332
-    }
-   ]
-  },
-  "NZ": {
-   "name": "New Zealand",
-   "iso": "NZ",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Last Christmas",
-     "artist": "Wham!",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "=",
-     "streams": 58919,
-     "streams_change": 11405
-    },
-    {
-     "rank": 2,
-     "title": "All I Want for Christmas Is You",
-     "artist": "Mariah Carey",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "=",
-     "streams": 57195,
-     "streams_change": 10085
-    },
-    {
-     "rank": 3,
-     "title": "Jingle Bell Rock",
-     "artist": "Bobby Helms",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 42329,
-     "streams_change": 7591
-    },
-    {
-     "rank": 4,
-     "title": "Santa Tell Me",
-     "artist": "Ariana Grande",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
-     "movement": "=",
-     "streams": 42191,
-     "streams_change": 7633
+     "streams": 488492,
+     "streams_change": 276617
     },
     {
      "rank": 5,
@@ -2849,15 +2735,129 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
      "movement": "+1",
-     "streams": 41372,
-     "streams_change": 8188
+     "streams": 477998,
+     "streams_change": 275192
+    }
+   ]
+  },
+  "NO": {
+   "name": "Norway",
+   "iso": "NO",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 264088,
+     "streams_change": 61770
+    },
+    {
+     "rank": 2,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "=",
+     "streams": 216791,
+     "streams_change": 45356
+    },
+    {
+     "rank": 3,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 208304,
+     "streams_change": 52052
+    },
+    {
+     "rank": 4,
+     "title": "It's Beginning to Look a Lot like Christmas",
+     "artist": "Michael Bublé",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/1rv46mRwDqMEhOBZ7vODg3",
+     "movement": "=",
+     "streams": 185030,
+     "streams_change": 47349
+    },
+    {
+     "rank": 5,
+     "title": "Himmel På Jord",
+     "artist": "Kurt Nilsen",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0WFyQgDzbQCfJuxcHW4Zrt",
+     "movement": "=",
+     "streams": 166856,
+     "streams_change": 41417
+    }
+   ]
+  },
+  "NZ": {
+   "name": "New Zealand",
+   "iso": "NZ",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "=",
+     "streams": 283962,
+     "streams_change": 189735
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "=",
+     "streams": 252460,
+     "streams_change": 163230
+    },
+    {
+     "rank": 3,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "=",
+     "streams": 223587,
+     "streams_change": 151794
+    },
+    {
+     "rank": 4,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 216756,
+     "streams_change": 146385
+    },
+    {
+     "rank": 5,
+     "title": "It's the Most Wonderful Time of the Year",
+     "artist": "Andy Williams",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
+     "movement": "+3",
+     "streams": 188795,
+     "streams_change": 130724
     }
    ]
   },
   "PA": {
    "name": "Panama",
    "iso": "PA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2866,8 +2866,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 19804,
-     "streams_change": 2524
+     "streams": 23440,
+     "streams_change": 1531
     },
     {
      "rank": 2,
@@ -2875,46 +2875,46 @@
      "artist": "Myke Towers",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2zMwhxsn38rjCCnIwpaoh4",
-     "movement": "+1",
-     "streams": 13564,
-     "streams_change": 1339
+     "movement": "=",
+     "streams": 17394,
+     "streams_change": 1563
     },
     {
      "rank": 3,
+     "title": "Aires De Navidad",
+     "artist": "Héctor Lavoe",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0LdlVrH3R9PCfaVNNVANgl",
+     "movement": "+42",
+     "streams": 16555,
+     "streams_change": 10912
+    },
+    {
+     "rank": 4,
      "title": "BbY WOW",
      "artist": "KAROL G",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
      "movement": "-1",
-     "streams": 12488,
-     "streams_change": 100
-    },
-    {
-     "rank": 4,
-     "title": "Neblina",
-     "artist": "Anuel AA",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-     "movement": "=",
-     "streams": 11239,
-     "streams_change": 1370
+     "streams": 14470,
+     "streams_change": 1429
     },
     {
      "rank": 5,
-     "title": "LNMLDM",
-     "artist": "Hades66",
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/1de7emDdxWXW0muEv8Jkmq",
-     "movement": "+1",
-     "streams": 10834,
-     "streams_change": 1466
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+31",
+     "streams": 14181,
+     "streams_change": 7841
     }
    ]
   },
   "PE": {
    "name": "Peru",
    "iso": "PE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2923,8 +2923,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 131913,
-     "streams_change": 7126
+     "streams": 143142,
+     "streams_change": 4267
     },
     {
      "rank": 2,
@@ -2933,8 +2933,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
      "movement": "=",
-     "streams": 98937,
-     "streams_change": 1871
+     "streams": 102165,
+     "streams_change": 422
     },
     {
      "rank": 3,
@@ -2943,35 +2943,35 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1PREzVLuDT6PSE9sej4wnV",
      "movement": "=",
-     "streams": 85419,
-     "streams_change": 6994
+     "streams": 90441,
+     "streams_change": 2851
     },
     {
      "rank": 4,
-     "title": "Me Rehúso",
-     "artist": "Danny Ocean",
+     "title": "Last Christmas",
+     "artist": "Wham!",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/6ifUES3keWjwXgae8pXI3o",
-     "movement": "+2",
-     "streams": 74872,
-     "streams_change": 2719
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+69",
+     "streams": 86723,
+     "streams_change": 49648
     },
     {
      "rank": 5,
-     "title": "Dichavate",
-     "artist": "Ya Ice Dilan",
+     "title": "Cuando No Era Cantante RMX - Remix",
+     "artist": "El Bogueto",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/6Ab2trdJulkRRhaJ9zVGQa",
+     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
      "movement": "-1",
-     "streams": 74791,
-     "streams_change": 1552
+     "streams": 86121,
+     "streams_change": 235
     }
    ]
   },
   "PH": {
    "name": "Philippines",
    "iso": "PH",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -2980,8 +2980,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4VnWT9DFcirLS1w90neMmM",
      "movement": "=",
-     "streams": 1760270,
-     "streams_change": 4909
+     "streams": 1833550,
+     "streams_change": 34486
     },
     {
      "rank": 2,
@@ -2990,8 +2990,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1EqRuhrJZU5R7aeWyw1z8D",
      "movement": "=",
-     "streams": 1168888,
-     "streams_change": 3604
+     "streams": 1130540,
+     "streams_change": -38058
     },
     {
      "rank": 3,
@@ -3000,35 +3000,35 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5U3UOiWDos9P2NWV7xTNwJ",
      "movement": "=",
-     "streams": 733758,
-     "streams_change": -6840
+     "streams": 842309,
+     "streams_change": -7186
     },
     {
      "rank": 4,
-     "title": "Baby 123",
-     "artist": "RAPROJECT SIX",
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/3chBLXLQgj1KB2h1KgQxmF",
-     "movement": "=",
-     "streams": 649619,
-     "streams_change": 20045
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+48",
+     "streams": 818901,
+     "streams_change": 558880
     },
     {
      "rank": 5,
-     "title": "Mahal Magmahal",
-     "artist": "Esremborak",
+     "title": "Last Christmas",
+     "artist": "Wham!",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/2bUvJywMOR7c56E9xdioMm",
-     "movement": "=",
-     "streams": 570943,
-     "streams_change": -18601
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+53",
+     "streams": 762081,
+     "streams_change": 511510
     }
    ]
   },
   "PK": {
    "name": "Pakistan",
    "iso": "PK",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3037,8 +3037,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0tW2gwaRzFQQrgr2UCO56G",
      "movement": "=",
-     "streams": 117539,
-     "streams_change": 39
+     "streams": 128532,
+     "streams_change": 9450
     },
     {
      "rank": 2,
@@ -3047,8 +3047,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5vTJrmnmJMAvFjrUpUWxyy",
      "movement": "=",
-     "streams": 77173,
-     "streams_change": 1277
+     "streams": 81998,
+     "streams_change": 4940
     },
     {
      "rank": 3,
@@ -3057,8 +3057,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5RllatX32881vD4af0SgUl",
      "movement": "=",
-     "streams": 69982,
-     "streams_change": 2302
+     "streams": 77435,
+     "streams_change": 4140
     },
     {
      "rank": 4,
@@ -3067,25 +3067,25 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7oNZfE9wnu7SP55LwNSiKG",
      "movement": "=",
-     "streams": 51533,
-     "streams_change": 1487
+     "streams": 51820,
+     "streams_change": 2206
     },
     {
      "rank": 5,
-     "title": "Straight Up",
-     "artist": "Karan Aujla",
+     "title": "Barsaat",
+     "artist": "Banjaare",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/3fky26FqPkMmTyg8wXJXp0",
-     "movement": "=",
-     "streams": 47686,
-     "streams_change": 1091
+     "spotify_url": "https://open.spotify.com/track/0DpUQ3mpAGy3bYsEKVy6t5",
+     "movement": "+2",
+     "streams": 49826,
+     "streams_change": 2697
     }
    ]
   },
   "PL": {
    "name": "Poland",
    "iso": "PL",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3094,8 +3094,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 353765,
-     "streams_change": 73176
+     "streams": 756752,
+     "streams_change": 169110
     },
     {
      "rank": 2,
@@ -3104,18 +3104,75 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 315073,
-     "streams_change": 64402
+     "streams": 614449,
+     "streams_change": 138767
     },
     {
      "rank": 3,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 496516,
+     "streams_change": 103174
+    },
+    {
+     "rank": 4,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+1",
+     "streams": 471024,
+     "streams_change": 100879
+    },
+    {
+     "rank": 5,
      "title": "Snowman",
      "artist": "Sia",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "-1",
+     "streams": 468357,
+     "streams_change": 83186
+    }
+   ]
+  },
+  "PT": {
+   "name": "Portugal",
+   "iso": "PT",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+1",
+     "streams": 214842,
+     "streams_change": 140514
+    },
+    {
+     "rank": 2,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "+2",
-     "streams": 261000,
-     "streams_change": 51307
+     "streams": 227930,
+     "streams_change": 155119
+    },
+    {
+     "rank": 3,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+8",
+     "streams": 146161,
+     "streams_change": 96591
     },
     {
      "rank": 4,
@@ -3123,83 +3180,26 @@
      "artist": "Brenda Lee",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "+2",
-     "streams": 240749,
-     "streams_change": 46923
+     "movement": "+12",
+     "streams": 138989,
+     "streams_change": 92542
     },
     {
      "rank": 5,
-     "title": "NIENAWIDZĘ WARSZAWY",
-     "artist": "Otsochodzi",
+     "title": "Underneath the Tree",
+     "artist": "Kelly Clarkson",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/0dx4T3AnNFqEw2f64UK60y",
-     "movement": "-2",
-     "streams": 239130,
-     "streams_change": 14122
-    }
-   ]
-  },
-  "PT": {
-   "name": "Portugal",
-   "iso": "PT",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Vida Loka",
-     "artist": "Plutonio",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2J6QDCcopQ5MMTY3PVr4j4",
-     "movement": "=",
-     "streams": 94076,
-     "streams_change": 3514
-    },
-    {
-     "rank": 2,
-     "title": "Isaltino",
-     "artist": "Plutonio",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/60JLAo6EBNUxHIHkBQlNDt",
-     "movement": "=",
-     "streams": 68368,
-     "streams_change": 454
-    },
-    {
-     "rank": 3,
-     "title": "BATE COXA",
-     "artist": "PEDRO SAMPAIO",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3gnZz7pYaSiZIrsQGvNh8P",
-     "movement": "=",
-     "streams": 59547,
-     "streams_change": 3152
-    },
-    {
-     "rank": 4,
-     "title": "Sagitário",
-     "artist": "Plutonio",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/6rG8S8xF6kmHS5zS0ColJC",
-     "movement": "+1",
-     "streams": 55877,
-     "streams_change": 4224
-    },
-    {
-     "rank": 5,
-     "title": "CR7",
-     "artist": "Plutonio",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7dg3JBafoISze8RxBFmiG2",
-     "movement": "-1",
-     "streams": 54583,
-     "streams_change": 1940
+     "spotify_url": "https://open.spotify.com/track/3nAp4IvdMPPWEH9uuXFFV5",
+     "movement": "+7",
+     "streams": 138727,
+     "streams_change": 89545
     }
    ]
   },
   "PY": {
    "name": "Paraguay",
    "iso": "PY",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3208,112 +3208,112 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 41473,
-     "streams_change": 722
+     "streams": 48423,
+     "streams_change": 4073
     },
     {
      "rank": 2,
+     "title": "Hasta Mañana",
+     "artist": "Los Grey's",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6xpAWfG5DF7jHBkLUaQk9U",
+     "movement": "+4",
+     "streams": 33931,
+     "streams_change": 10147
+    },
+    {
+     "rank": 3,
      "title": "BbY WOW",
      "artist": "KAROL G",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-     "movement": "=",
-     "streams": 26082,
-     "streams_change": -550
+     "movement": "-1",
+     "streams": 31915,
+     "streams_change": 3819
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Neblina",
      "artist": "Anuel AA",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-     "movement": "=",
-     "streams": 25959,
-     "streams_change": 314
-    },
-    {
-     "rank": 4,
-     "title": "Las mas bonitas son p#tas",
-     "artist": "Anuel AA",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/4vJaNTSA8fYLLLSauHmkLe",
-     "movement": "+1",
-     "streams": 22655,
-     "streams_change": 732
+     "movement": "-1",
+     "streams": 29651,
+     "streams_change": 1731
     },
     {
      "rank": 5,
-     "title": "Pós - Ao Vivo",
-     "artist": "Felipe e Rodrigo",
+     "title": "Cuando No Era Cantante RMX - Remix",
+     "artist": "El Bogueto",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/2XCT6boK7AFba6av4NOIj7",
+     "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
      "movement": "-1",
-     "streams": 22423,
-     "streams_change": -577
+     "streams": 28261,
+     "streams_change": 1428
     }
    ]
   },
   "RO": {
    "name": "Romania",
    "iso": "RO",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "Și ce dacă sunt țigan",
-     "artist": "Ursaru",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3vEGGFXGPjqW2p40wOX3Xj",
-     "movement": "=",
-     "streams": 44479,
-     "streams_change": 6123
-    },
-    {
-     "rank": 2,
-     "title": "Aroganta",
-     "artist": "Mariano",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/5CP04HPY0NybXS5SZ3OLBm",
-     "movement": "=",
-     "streams": 36020,
-     "streams_change": -613
-    },
-    {
-     "rank": 3,
-     "title": "Meduza",
-     "artist": "Aerozen",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7EUrEnWcsPqIniqFFL32Te",
-     "movement": "=",
-     "streams": 31392,
-     "streams_change": -333
-    },
-    {
-     "rank": 4,
      "title": "Last Christmas",
      "artist": "Wham!",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
-     "movement": "+3",
-     "streams": 26100,
-     "streams_change": 3311
+     "movement": "+2",
+     "streams": 54905,
+     "streams_change": 20557
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+4",
+     "streams": 47091,
+     "streams_change": 17431
+    },
+    {
+     "rank": 3,
+     "title": "Jingle Bell Rock",
+     "artist": "Bobby Helms",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
+     "movement": "+5",
+     "streams": 43504,
+     "streams_change": 16553
+    },
+    {
+     "rank": 4,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "+6",
+     "streams": 40746,
+     "streams_change": 14921
     },
     {
      "rank": 5,
-     "title": "Shotta's.",
-     "artist": "Season 25",
+     "title": "Snowman",
+     "artist": "Sia",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/1ApUYfDejOBvrTnar2Wyf3",
-     "movement": "-1",
-     "streams": 24844,
-     "streams_change": -391
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "+4",
+     "streams": 39456,
+     "streams_change": 12519
     }
    ]
   },
   "SA": {
    "name": "Saudi Arabia",
    "iso": "SA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3321,56 +3321,56 @@
      "artist": "Jung Kook",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
-     "movement": "=",
-     "streams": 15455,
-     "streams_change": 2325
+     "movement": "+4",
+     "streams": 21495,
+     "streams_change": 9303
     },
     {
      "rank": 2,
-     "title": "شلون بية",
-     "artist": "Aws Al Saber",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/4QlbWOnT3ZoR2mTsyg362u",
-     "movement": "=",
-     "streams": 13626,
-     "streams_change": 855
-    },
-    {
-     "rank": 3,
      "title": "لك اماني",
      "artist": "BDR",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7MgVVRghmvswcmFVoan6Ym",
-     "movement": "=",
-     "streams": 13241,
-     "streams_change": 940
+     "movement": "-1",
+     "streams": 15670,
+     "streams_change": 1984
     },
     {
-     "rank": 4,
+     "rank": 3,
      "title": "عفتني",
      "artist": "Sabah Mahmod",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5WFEeDclrtcviUwnbpHiiF",
      "movement": "=",
-     "streams": 12093,
-     "streams_change": 218
+     "streams": 13160,
+     "streams_change": 465
+    },
+    {
+     "rank": 4,
+     "title": "كابوس",
+     "artist": "نسرين ايمن",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6xzC4Zbr9TpUJ1OxUxA9oK",
+     "movement": "=",
+     "streams": 12733,
+     "streams_change": 485
     },
     {
      "rank": 5,
-     "title": "مهموم",
-     "artist": "Raad And Methaq",
+     "title": "شلون بية",
+     "artist": "Aws Al Saber",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/45DbtGwLq1NRUN4L2jcfzJ",
-     "movement": "+2",
-     "streams": 10776,
-     "streams_change": 799
+     "spotify_url": "https://open.spotify.com/track/4QlbWOnT3ZoR2mTsyg362u",
+     "movement": "-3",
+     "streams": 12724,
+     "streams_change": -157
     }
    ]
   },
   "SE": {
    "name": "Sweden",
    "iso": "SE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3379,8 +3379,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 244314,
-     "streams_change": 58503
+     "streams": 633566,
+     "streams_change": 213184
     },
     {
      "rank": 2,
@@ -3389,159 +3389,159 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 215530,
-     "streams_change": 50816
+     "streams": 562411,
+     "streams_change": 190320
     },
     {
      "rank": 3,
-     "title": "Tänd ett ljus",
-     "artist": "Triad",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0WeT9UnF79pGH5ohYHsnD9",
-     "movement": "=",
-     "streams": 157495,
-     "streams_change": 40174
-    },
-    {
-     "rank": 4,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 152511,
-     "streams_change": 36543
-    },
-    {
-     "rank": 5,
      "title": "Rockin' Around The Christmas Tree",
      "artist": "Brenda Lee",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 432515,
+     "streams_change": 152667
+    },
+    {
+     "rank": 4,
+     "title": "Feliz Navidad",
+     "artist": "José Feliciano",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/3qCeq0rWK67SoBDgFd2sId",
      "movement": "+1",
-     "streams": 148750,
-     "streams_change": 38875
+     "streams": 407425,
+     "streams_change": 141752
+    },
+    {
+     "rank": 5,
+     "title": "Tänd ett ljus",
+     "artist": "Triad",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0WeT9UnF79pGH5ohYHsnD9",
+     "movement": "-1",
+     "streams": 406534,
+     "streams_change": 132307
     }
    ]
   },
   "SG": {
    "name": "Singapore",
    "iso": "SG",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+2",
+     "streams": 70919,
+     "streams_change": 37734
+    },
+    {
+     "rank": 2,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+2",
+     "streams": 66985,
+     "streams_change": 36943
+    },
+    {
+     "rank": 3,
      "title": "The End Of The World",
      "artist": "SIENNA SPIRO",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5TD9DWILo3k2FG7GmxyXML",
-     "movement": "=",
-     "streams": 59989,
-     "streams_change": 2408
-    },
-    {
-     "rank": 2,
-     "title": "SWIM",
-     "artist": "BTS",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
-     "movement": "+1",
-     "streams": 37217,
-     "streams_change": 1359
-    },
-    {
-     "rank": 3,
-     "title": "Love Options",
-     "artist": "BESTie",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
-     "movement": "-1",
-     "streams": 36425,
-     "streams_change": -338
+     "movement": "-2",
+     "streams": 56729,
+     "streams_change": -3271
     },
     {
      "rank": 4,
-     "title": "Body to Body",
-     "artist": "BTS",
+     "title": "Santa Tell Me",
+     "artist": "Ariana Grande",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/2rKkfc4VZ74FQDc1FF1Zo6",
-     "movement": "=",
-     "streams": 32533,
-     "streams_change": 1118
+     "spotify_url": "https://open.spotify.com/track/0lizgQ7Qw35od7CYaoMBZb",
+     "movement": "+6",
+     "streams": 53191,
+     "streams_change": 27097
     },
     {
      "rank": 5,
-     "title": "Hooligan",
-     "artist": "BTS",
+     "title": "Snowman",
+     "artist": "Sia",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/20dAJsyno9ZoBLJtqgQnUI",
-     "movement": "=",
-     "streams": 32105,
-     "streams_change": 2475
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "+2",
+     "streams": 52115,
+     "streams_change": 24819
     }
    ]
   },
   "SK": {
    "name": "Slovakia",
    "iso": "SK",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "SuperStar",
-     "artist": "Calin",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2R0pXrhBigrg6ZNb3Bv4MH",
-     "movement": "=",
-     "streams": 37661,
-     "streams_change": 2528
-    },
-    {
-     "rank": 2,
      "title": "Last Christmas",
      "artist": "Wham!",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "=",
-     "streams": 35023,
-     "streams_change": 5556
+     "streams": 80399,
+     "streams_change": 30913
     },
     {
-     "rank": 3,
+     "rank": 2,
      "title": "All I Want for Christmas Is You",
      "artist": "Mariah Carey",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
      "movement": "=",
-     "streams": 31027,
-     "streams_change": 4755
+     "streams": 64513,
+     "streams_change": 21594
+    },
+    {
+     "rank": 3,
+     "title": "Každý deň budú vraj Vianoce",
+     "artist": "Lojzo",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6dlkr04x93THYt2Cklv91b",
+     "movement": "+4",
+     "streams": 52684,
+     "streams_change": 23820
     },
     {
      "rank": 4,
-     "title": "Snowman",
-     "artist": "Sia",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
-     "movement": "=",
-     "streams": 27833,
-     "streams_change": 3971
-    },
-    {
-     "rank": 5,
      "title": "Jingle Bell Rock",
      "artist": "Bobby Helms",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 23117,
-     "streams_change": 3255
+     "movement": "+1",
+     "streams": 52333,
+     "streams_change": 17680
+    },
+    {
+     "rank": 5,
+     "title": "Snowman",
+     "artist": "Sia",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7uoFMmxln0GPXQ0AcCBXRq",
+     "movement": "-2",
+     "streams": 52034,
+     "streams_change": 14334
     }
    ]
   },
   "SV": {
    "name": "El Salvador",
    "iso": "SV",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3550,8 +3550,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6VDw2mGBIa4csypjOhS6JT",
      "movement": "=",
-     "streams": 32135,
-     "streams_change": 1441
+     "streams": 34660,
+     "streams_change": 1593
     },
     {
      "rank": 2,
@@ -3560,8 +3560,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 29170,
-     "streams_change": 1957
+     "streams": 32839,
+     "streams_change": 1318
     },
     {
      "rank": 3,
@@ -3570,35 +3570,35 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/56V7nzrqr6Sq1uFym4odwa",
      "movement": "=",
-     "streams": 25688,
-     "streams_change": 1795
+     "streams": 30093,
+     "streams_change": 640
     },
     {
      "rank": 4,
+     "title": "Arbolito de Navidad",
+     "artist": "La Sonora Dinamita",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/5Cps4dnddBRxg8VSn6UA9t",
+     "movement": "+50",
+     "streams": 28487,
+     "streams_change": 17693
+    },
+    {
+     "rank": 5,
      "title": "Olimpo",
      "artist": "Neton Vega",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0vGKL7wzfkhzGEJScbYt7N",
-     "movement": "=",
-     "streams": 23917,
-     "streams_change": 105
-    },
-    {
-     "rank": 5,
-     "title": "BbY WOW",
-     "artist": "KAROL G",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3h5T5JypYU7huFiVYhv1dr",
-     "movement": "=",
-     "streams": 20265,
-     "streams_change": 393
+     "movement": "-1",
+     "streams": 25583,
+     "streams_change": 1386
     }
    ]
   },
   "TH": {
    "name": "Thailand",
    "iso": "TH",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3607,8 +3607,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1MByAT550hFxW3RZgb6EGy",
      "movement": "=",
-     "streams": 186170,
-     "streams_change": -338
+     "streams": 221699,
+     "streams_change": 12910
     },
     {
      "rank": 2,
@@ -3617,45 +3617,45 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/687OL6QdsLt1H8oU108dO5",
      "movement": "=",
-     "streams": 175525,
-     "streams_change": -2690
+     "streams": 182533,
+     "streams_change": -3305
     },
     {
      "rank": 3,
-     "title": "ได้แค่เดินมาส่ง (The Last Walk)",
-     "artist": "GAVIN:D",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/1FhxX1Su9kwKFEqM4qqEJ6",
-     "movement": "+3",
-     "streams": 150103,
-     "streams_change": 6152
-    },
-    {
-     "rank": 4,
-     "title": "รอ SIS (TER)",
-     "artist": "DICEBLUE",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0jJ4i5wVYz6ENRrJqDWfz6",
-     "movement": "-1",
-     "streams": 149220,
-     "streams_change": -10062
-    },
-    {
-     "rank": 5,
      "title": "ขึ้นใจ (3am call)",
      "artist": "Mirrr",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/36OWvhv70Cu3LGC92N79qs",
      "movement": "=",
-     "streams": 148358,
-     "streams_change": 618
+     "streams": 175839,
+     "streams_change": 6123
+    },
+    {
+     "rank": 4,
+     "title": "ไม่ได้ตั้งตัว (Without Goodbye)",
+     "artist": "BLVCKHEART",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/5RRRpR2ZiUMGxXOkDiYkzJ",
+     "movement": "=",
+     "streams": 171755,
+     "streams_change": 5407
+    },
+    {
+     "rank": 5,
+     "title": "เมื่อไหร่จะมี (มีใจให้กัน)",
+     "artist": "BLVCKHEART",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/7L3sb4eqF8zfQU8nAekHPm",
+     "movement": "=",
+     "streams": 157233,
+     "streams_change": 1023
     }
    ]
   },
   "TR": {
    "name": "Turkey",
    "iso": "TR",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3664,55 +3664,55 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7KPN3Z7QBRHuWPukEr9EsA",
      "movement": "=",
-     "streams": 538477,
-     "streams_change": 2040
+     "streams": 613542,
+     "streams_change": 7345
     },
     {
      "rank": 2,
-     "title": "illüzyon",
-     "artist": "CRUSH",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
-     "movement": "=",
-     "streams": 481532,
-     "streams_change": -26249
-    },
-    {
-     "rank": 3,
      "title": "AYRILIYORUZ",
      "artist": "Zeki Arkun",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1QFkEeBqQXP1naUsu85bYI",
      "movement": "=",
-     "streams": 444383,
-     "streams_change": -6095
+     "streams": 480102,
+     "streams_change": -3882
+    },
+    {
+     "rank": 3,
+     "title": "illüzyon",
+     "artist": "CRUSH",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/4cC6M95i9CICSkmkCcPMbj",
+     "movement": "=",
+     "streams": 442751,
+     "streams_change": -33165
     },
     {
      "rank": 4,
-     "title": "Kralın Kızı",
-     "artist": "Ahiyan",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
-     "movement": "=",
-     "streams": 425494,
-     "streams_change": 8109
-    },
-    {
-     "rank": 5,
      "title": "Karaca",
      "artist": "Ahiyan",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6ANUpncl3AVURIVRD6AT7t",
      "movement": "=",
-     "streams": 364830,
-     "streams_change": -7135
+     "streams": 433943,
+     "streams_change": -14170
+    },
+    {
+     "rank": 5,
+     "title": "Kralın Kızı",
+     "artist": "Ahiyan",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/4nCjL15kmLv68gO5Cvvgnz",
+     "movement": "=",
+     "streams": 429554,
+     "streams_change": -16309
     }
    ]
   },
   "TW": {
    "name": "Taiwan",
    "iso": "TW",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3721,8 +3721,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/63gCdrDtZlt1PMIGrzYEqt",
      "movement": "=",
-     "streams": 89890,
-     "streams_change": -3261
+     "streams": 96386,
+     "streams_change": 2993
     },
     {
      "rank": 2,
@@ -3731,45 +3731,45 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/629FqLOdjtsXh5b45FTk43",
      "movement": "=",
-     "streams": 58016,
-     "streams_change": 2696
+     "streams": 63321,
+     "streams_change": 2412
     },
     {
      "rank": 3,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+35",
+     "streams": 49283,
+     "streams_change": 23634
+    },
+    {
+     "rank": 4,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "+38",
+     "streams": 48446,
+     "streams_change": 23309
+    },
+    {
+     "rank": 5,
      "title": "NEON",
      "artist": "A2O",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5PvLNQRNRj61y3CU4SFIY4",
-     "movement": "=",
-     "streams": 45334,
-     "streams_change": 224
-    },
-    {
-     "rank": 4,
-     "title": "海屿你",
-     "artist": "马也_Crabbit",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3LZ9j8ja4j6ycSUpCA8fXX",
-     "movement": "=",
-     "streams": 41554,
-     "streams_change": -2685
-    },
-    {
-     "rank": 5,
-     "title": "一個人想著一個人",
-     "artist": "Pets Tseng",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/3n3zzFH7zzO0gJNaw4RKSm",
-     "movement": "+5",
-     "streams": 39351,
-     "streams_change": 2899
+     "movement": "-2",
+     "streams": 45893,
+     "streams_change": 1025
     }
    ]
   },
   "UA": {
    "name": "Ukraine",
    "iso": "UA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3778,65 +3778,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1DINY1ylW1Xv4cF88bOHXp",
      "movement": "=",
-     "streams": 35086,
-     "streams_change": 2246
-    },
-    {
-     "rank": 2,
-     "title": "ДИНАСТИЯ",
-     "artist": "VILLIAN",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/6MtUSSf9h4s2lKkkkXdu5J",
-     "movement": "=",
-     "streams": 27861,
-     "streams_change": 310
-    },
-    {
-     "rank": 3,
-     "title": "Дві весни",
-     "artist": "Jerry Heil",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/1LqZGmuthue7GOtBp6hEmQ",
-     "movement": "=",
-     "streams": 19992,
-     "streams_change": 245
-    },
-    {
-     "rank": 4,
-     "title": "так похуй",
-     "artist": "madk1d",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/1dpHnn6eh4Pz55UproSdJv",
-     "movement": "=",
-     "streams": 16086,
-     "streams_change": -216
-    },
-    {
-     "rank": 5,
-     "title": "Не виновен",
-     "artist": "Icegergert",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2WeDu0QB8FlNel61v1VnoG",
-     "movement": "=",
-     "streams": 15208,
-     "streams_change": -320
-    }
-   ]
-  },
-  "US": {
-   "name": "United States",
-   "iso": "US",
-   "chart_date": "2026-12-22",
-   "top": [
-    {
-     "rank": 1,
-     "title": "Rockin' Around The Christmas Tree",
-     "artist": "Brenda Lee",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
-     "movement": "=",
-     "streams": 2397909,
-     "streams_change": 146531
+     "streams": 30550,
+     "streams_change": -1822
     },
     {
      "rank": 2,
@@ -3845,18 +3788,75 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
      "movement": "+2",
-     "streams": 2219125,
-     "streams_change": 138988
+     "streams": 25724,
+     "streams_change": 9333
     },
     {
      "rank": 3,
+     "title": "ДИНАСТИЯ",
+     "artist": "VILLIAN",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6MtUSSf9h4s2lKkkkXdu5J",
+     "movement": "-1",
+     "streams": 25517,
+     "streams_change": -2477
+    },
+    {
+     "rank": 4,
+     "title": "Дві весни",
+     "artist": "Jerry Heil",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/1LqZGmuthue7GOtBp6hEmQ",
+     "movement": "-1",
+     "streams": 21127,
+     "streams_change": -850
+    },
+    {
+     "rank": 5,
+     "title": "All I Want for Christmas Is You",
+     "artist": "Mariah Carey",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
+     "movement": "+7",
+     "streams": 20232,
+     "streams_change": 7904
+    }
+   ]
+  },
+  "US": {
+   "name": "United States",
+   "iso": "US",
+   "chart_date": "2026-12-24",
+   "top": [
+    {
+     "rank": 1,
+     "title": "Rockin' Around The Christmas Tree",
+     "artist": "Brenda Lee",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2EjXfH91m7f8HiJN1yQg97",
+     "movement": "=",
+     "streams": 5054039,
+     "streams_change": 1983322
+    },
+    {
+     "rank": 2,
      "title": "Jingle Bell Rock",
      "artist": "Bobby Helms",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/7vQbuQcyTflfCIOu3Uzzya",
-     "movement": "=",
-     "streams": 2207355,
-     "streams_change": 102830
+     "movement": "+1",
+     "streams": 4657672,
+     "streams_change": 1843342
+    },
+    {
+     "rank": 3,
+     "title": "Last Christmas",
+     "artist": "Wham!",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2FRnf9qhLbvw8fu4IBXx78",
+     "movement": "-1",
+     "streams": 4605663,
+     "streams_change": 1769944
     },
     {
      "rank": 4,
@@ -3864,9 +3864,9 @@
      "artist": "Mariah Carey",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0bYg9bo50gSsH3LtXe2SQn",
-     "movement": "-2",
-     "streams": 2203730,
-     "streams_change": 85829
+     "movement": "=",
+     "streams": 4283686,
+     "streams_change": 1600441
     },
     {
      "rank": 5,
@@ -3875,15 +3875,15 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/1IcR6RlgvDczfvoWJSSY2A",
      "movement": "=",
-     "streams": 1982771,
-     "streams_change": 125083
+     "streams": 3895012,
+     "streams_change": 1464880
     }
    ]
   },
   "UY": {
    "name": "Uruguay",
    "iso": "UY",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -3892,85 +3892,85 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
      "movement": "=",
-     "streams": 23693,
-     "streams_change": 293
+     "streams": 28241,
+     "streams_change": 2131
     },
     {
      "rank": 2,
+     "title": "Dime Tú",
+     "artist": "La Penúltima",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2tE00CWlJrVIRQKJLpFZGf",
+     "movement": "+3",
+     "streams": 24374,
+     "streams_change": 6872
+    },
+    {
+     "rank": 3,
      "title": "Neblina",
      "artist": "Anuel AA",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-     "movement": "=",
-     "streams": 20568,
-     "streams_change": -520
+     "movement": "-1",
+     "streams": 23547,
+     "streams_change": 1190
     },
     {
-     "rank": 3,
+     "rank": 4,
      "title": "Sexo Nama",
      "artist": "Anuel AA",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
-     "movement": "=",
-     "streams": 19429,
-     "streams_change": -610
-    },
-    {
-     "rank": 4,
-     "title": "Instagram",
-     "artist": "Anuel AA",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/0Sm5KZ72No0IxfzkRj9myP",
-     "movement": "=",
-     "streams": 17006,
-     "streams_change": -563
+     "movement": "-1",
+     "streams": 22867,
+     "streams_change": 940
     },
     {
      "rank": 5,
-     "title": "Los Diablos",
-     "artist": "Anuel AA",
+     "title": "Mariposas",
+     "artist": "La Penúltima",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/5uEAwz0xd8qsvVmWs5O5nQ",
-     "movement": "=",
-     "streams": 15886,
-     "streams_change": -564
+     "spotify_url": "https://open.spotify.com/track/66EoJdYZiJkuQGXRCwZwfx",
+     "movement": "+8",
+     "streams": 20880,
+     "streams_change": 6746
     }
    ]
   },
   "VE": {
    "name": "Venezuela",
    "iso": "VE",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
-     "title": "SWIM",
-     "artist": "BTS",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
-     "movement": "=",
-     "streams": 41355,
-     "streams_change": -1985
-    },
-    {
-     "rank": 2,
      "title": "Vuelve",
      "artist": "Anuel AA",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/4ahIZE1DJMjXcbw2DbXn3l",
-     "movement": "=",
-     "streams": 34026,
-     "streams_change": 1710
+     "movement": "+1",
+     "streams": 43175,
+     "streams_change": 5306
+    },
+    {
+     "rank": 2,
+     "title": "SWIM",
+     "artist": "BTS",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/68lbSrXDORS51pmyjZv712",
+     "movement": "-1",
+     "streams": 39998,
+     "streams_change": -2808
     },
     {
      "rank": 3,
-     "title": "Inglés En Miami",
-     "artist": "Rawayana",
+     "title": "Amparito",
+     "artist": "Maracaibo 15",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/3Y1xjjepdqMP141ipYCAqA",
-     "movement": "+3",
-     "streams": 32272,
-     "streams_change": 11609
+     "spotify_url": "https://open.spotify.com/track/7JROzRIIqOlXCLeqKUMhb2",
+     "movement": "+18",
+     "streams": 34619,
+     "streams_change": 17127
     },
     {
      "rank": 4,
@@ -3979,8 +3979,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/0quNm8c3QIzX86qnIXp5in",
      "movement": "-1",
-     "streams": 26439,
-     "streams_change": 738
+     "streams": 32088,
+     "streams_change": 2428
     },
     {
      "rank": 5,
@@ -3988,16 +3988,16 @@
      "artist": "Anuel AA",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/3DaqQ9fD4CAWrGCN3pWiso",
-     "movement": "-1",
-     "streams": 25384,
-     "streams_change": 1202
+     "movement": "=",
+     "streams": 29433,
+     "streams_change": 2196
     }
    ]
   },
   "VN": {
    "name": "Vietnam",
    "iso": "VN",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -4006,8 +4006,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2HRgqmZQC0MC7GeNuDIXHN",
      "movement": "=",
-     "streams": 183526,
-     "streams_change": -4742
+     "streams": 161866,
+     "streams_change": -26129
     },
     {
      "rank": 2,
@@ -4016,8 +4016,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6ELX356o21U28T73ZxruUj",
      "movement": "=",
-     "streams": 164436,
-     "streams_change": 5233
+     "streams": 159958,
+     "streams_change": -8023
     },
     {
      "rank": 3,
@@ -4026,8 +4026,8 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/2HEd2fkMbbIclpv8pYvWW0",
      "movement": "=",
-     "streams": 156675,
-     "streams_change": 7689
+     "streams": 148879,
+     "streams_change": -4484
     },
     {
      "rank": 4,
@@ -4036,25 +4036,25 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/6CTdPSNvUYw7UjerVIkUia",
      "movement": "=",
-     "streams": 133150,
-     "streams_change": 3472
+     "streams": 138488,
+     "streams_change": -1227
     },
     {
      "rank": 5,
-     "title": "Love is Blind (Feat. Jung Kook of BTS)",
-     "artist": "CODE KUNST",
+     "title": "Không Buông",
+     "artist": "Hngle",
      "art": null,
-     "spotify_url": "https://open.spotify.com/track/6DBSLZM0XwIeRtlb5RaFw7",
+     "spotify_url": "https://open.spotify.com/track/1ApIGNgp1azc0qB61x4GzG",
      "movement": "=",
-     "streams": 119909,
-     "streams_change": 1210
+     "streams": 127548,
+     "streams_change": -2365
     }
    ]
   },
   "ZA": {
    "name": "South Africa",
    "iso": "ZA",
-   "chart_date": "2026-12-22",
+   "chart_date": "2026-12-24",
    "top": [
     {
      "rank": 1,
@@ -4063,48 +4063,48 @@
      "art": null,
      "spotify_url": "https://open.spotify.com/track/5egspxTv2n1RX7etEQqXul",
      "movement": "=",
-     "streams": 201339,
-     "streams_change": 14197
+     "streams": 296268,
+     "streams_change": 79775
     },
     {
      "rank": 2,
-     "title": "Myeke",
-     "artist": "Mshinwemali",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/6AHXrxdVlMDI7Zs7buBGiT",
-     "movement": "=",
-     "streams": 136079,
-     "streams_change": 17918
-    },
-    {
-     "rank": 3,
-     "title": "Remember",
-     "artist": "Tman Xpress",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/2gQeDLTAReVA7cZU5rU9hb",
-     "movement": "=",
-     "streams": 106497,
-     "streams_change": 8301
-    },
-    {
-     "rank": 4,
-     "title": "Ama hem hem",
-     "artist": "Thatohatsi",
-     "art": null,
-     "spotify_url": "https://open.spotify.com/track/1ydfIuriiat9o4ItjhaFs5",
-     "movement": "+2",
-     "streams": 104881,
-     "streams_change": 12283
-    },
-    {
-     "rank": 5,
      "title": "Sorry Batswadi Baka",
      "artist": "DJ Maphorisa",
      "art": null,
      "spotify_url": "https://open.spotify.com/track/177p3g9OvZAJrvrVShnHaT",
+     "movement": "+2",
+     "streams": 136186,
+     "streams_change": 32022
+    },
+    {
+     "rank": 3,
+     "title": "Myeke",
+     "artist": "Mshinwemali",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/6AHXrxdVlMDI7Zs7buBGiT",
      "movement": "-1",
-     "streams": 102383,
-     "streams_change": 5543
+     "streams": 133539,
+     "streams_change": 25827
+    },
+    {
+     "rank": 4,
+     "title": "Remember",
+     "artist": "Tman Xpress",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/2gQeDLTAReVA7cZU5rU9hb",
+     "movement": "+1",
+     "streams": 133351,
+     "streams_change": 29293
+    },
+    {
+     "rank": 5,
+     "title": "Luqale Sakudlala",
+     "artist": "G-Jealous",
+     "art": null,
+     "spotify_url": "https://open.spotify.com/track/1JWbVuQHwOxchFglTn2Rwq",
+     "movement": "-2",
+     "streams": 125549,
+     "streams_change": 20122
     }
    ]
   }
